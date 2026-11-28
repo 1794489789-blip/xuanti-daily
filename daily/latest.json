@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T09:00:00+08:00",
+  "mode": "manual",
+  "hot": [
+    {
+      "track": "A",
+      "source": "36氪 · 2026-11",
+      "title": "AI 漫剧进入「40 元时代」：一天交付一部剧，报价降到原来的五分之一",
+      "heat": 5,
+      "note": "价格战已经开打，可做一条「低价剧到底还能不能赚钱」的拆解"
+    },
+    {
+      "track": "A",
+      "source": "浙江日报 · 2026-11",
+      "title": "AI 漫剧进影院：武汉院线首次把百亿播放的漫剧搬进专业影厅",
+      "heat": 4,
+      "note": "线下场景是新增量，适合做「漫剧的第二增长曲线」"
+    },
+    {
+      "track": "B",
+      "source": "新华网 · 2026-11-09",
+      "title": "新华深读：一人公司潮起，一个工位带 80 个 AI 智能体上班",
+      "heat": 4,
+      "note": "从「自己干活」到「指挥数字员工」，可拆岗位分工"
+    }
+  ],
+  "topics": [
+    {
+      "track": "A",
+      "format": "video",
+      "title": "每分钟 40 元、一天一部剧：AI 漫剧价格战打到了哪一步",
+      "audience": "中小漫剧团队与个人创作者",
+      "scores": { "market": 5, "fit": 5, "cost": 4, "potential": 5, "durable": 3 },
+      "note": "36氪：B 级 500-800 元/分钟、C 级跑量剧 200-500 元/分钟，而低价已压到 40 元/分钟"
+    },
+    {
+      "track": "A",
+      "format": "video",
+      "title": "单部成本从 10 万降到 4 万，算力成了第一大开销：钱该怎么花",
+      "audience": "想控成本的制片与创作者",
+      "scores": { "market": 4, "fit": 5, "cost": 5, "potential": 4, "durable": 4 },
+      "note": "证券日报 11 月：80 分钟标准作品成本降到 4 万元，每分钟 1250 元降至 500 元，算力取代人工成第一大成本"
+    },
+    {
+      "track": "A",
+      "format": "video",
+      "title": "一千多集还没完结：AI 短剧越拉越长，七日留存却掉了 17 个百分点",
+      "audience": "做短剧运营与投放的人",
+      "scores": { "market": 5, "fit": 4, "cost": 4, "potential": 5, "durable": 3 },
+      "note": "海报新闻：Q3 短剧七日留存较 Q1 下滑 17 个百分点；红果 10 月起取消规模系数、按真实消费付费"
+    },
+    {
+      "track": "A",
+      "format": "video",
+      "title": "AI 漫剧进影院：百亿播放的剧放上大银幕，卖的到底是什么",
+      "audience": "想找线下变现路径的团队",
+      "scores": { "market": 3, "fit": 4, "cost": 3, "potential": 4, "durable": 3 },
+      "note": "武汉江岸区影城做「限时派对」，配套主题场景与周边兑换（浙江日报）"
+    },
+    {
+      "track": "B",
+      "format": "article",
+      "title": "一个工位、80 个 AI 智能体：一人公司到底怎么分工",
+      "audience": "想单人创业的上班族",
+      "scores": { "market": 5, "fit": 5, "cost": 4, "potential": 5, "durable": 4 },
+      "note": "新华深读探访杭州滨江 OPC 创业者，80 个智能体分管调研、内容等环节"
+    },
+    {
+      "track": "B",
+      "format": "article",
+      "title": "全国一人公司 1600 万家、占企业总量 27.4%：普通人还有位置吗",
+      "audience": "观望中的个体创业者",
+      "scores": { "market": 4, "fit": 4, "cost": 4, "potential": 4, "durable": 3 },
+      "note": "新华社：截至 2025 年 6 月一人有限责任公司超 1600 万家；2026 年多地出现 OPC 社区"
+    },
+    {
+      "track": "B",
+      "format": "article",
+      "title": "手搓一个爆款要多久：个人开发者用 AI 做产品的真实周期",
+      "audience": "有想法但没团队的开发者",
+      "scores": { "market": 4, "fit": 4, "cost": 5, "potential": 4, "durable": 3 },
+      "note": "新华网：「手搓」模式低成本、短周期，个人开发者靠 AI 快速做出爆款工具"
+    }
+  ]
+}
