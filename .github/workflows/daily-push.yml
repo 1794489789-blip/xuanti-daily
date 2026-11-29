@@ -1,6 +1,8 @@
 name: daily-push
 
 on:
+  push:
+    branches: [main]
   schedule:
     # GitHub 用 UTC；提前到北京时间 08:35 / 08:50 生成，9 点前就绪；09:20 再补一次
     - cron: '35 0 * * *'
@@ -10,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  models: read
 
 concurrency:
   group: daily-push
@@ -30,13 +33,15 @@ jobs:
       - name: 生成当天 10 条
         run: node scripts/generate.mjs
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FORCE: '1'
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
           LLM_MODEL: ${{ vars.LLM_MODEL }}
 
       - name: 校验当天文件
         run: |
-          node -e "const j=require('./daily/latest.json');if(j.hot.length!==3||j.topics.length!==7)process.exit(1);console.log('条数正常',j.date)"
+          node -e "const j=require('./daily/latest.json');if(j.hot.length!==3||j.topics.length!==7)process.exit(1);console.log('条数正常',j.date,j.engine)"
 
       - name: 提交更新
         run: |
