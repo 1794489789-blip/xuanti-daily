@@ -1,6 +1,6 @@
 // 每天生成「7 条候选选题 + 3 条热点」，写入 daily/latest.json
 // 数据来源：Google News RSS + 36氪/钛媒体 RSS（真实标题与来源）；若配置了 LLM_API_KEY，则用大模型加工成选题
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, writeFile, readFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -224,6 +224,15 @@ async function llmBased(pool) {
 
 async function main() {
   const { date, generatedAt } = bjNow();
+  if (!process.env.FORCE) {
+    try {
+      const cur = JSON.parse(await readFile(OUT, 'utf8'));
+      if (cur.date === date && cur.topics && cur.topics.length === 7) {
+        console.log(`今天（${date}）已生成过，跳过，保留现有内容`);
+        return;
+      }
+    } catch (e) { /* 文件不存在时继续生成 */ }
+  }
   const pool = await collect();
   if (pool.length < 10) throw new Error(`只抓到 ${pool.length} 条，不足 10 条，保留上一版`);
   let result;
