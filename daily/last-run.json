@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-29",
+  "engine": "kept",
+  "pool": 30,
+  "errors": [
+    "pool=215",
+    "openai/gpt-4o-mini: Unexpected token 'O', \"OK\r\n\" is not valid JSON",
+    "openai/gpt-4.1-mini: Unexpected token 'O', \"OK\r\n\" is not valid JSON",
+    "openai/gpt-4o: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  ],
+  "at": "2026-11-29T12:38:20.611Z"
+}
