@@ -1,5 +1,6 @@
 // 每天生成「7 条候选选题 + 3 条热点」，写入 daily/latest.json
-// 生成优先级：LLM_API_KEY（自定义大模型）> GITHUB_TOKEN（GitHub Models）> 规则版
+// 数据来源：Google News RSS + 36氪/钛媒体 RSS（真实标题与来源）
+// 生成优先级：LLM_API_KEY（自定义大模型）> 规则版
 import { mkdir, writeFile, readFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -114,6 +115,9 @@ function usable(title) {
   const t = cleanHeadline(title);
   if (t.length < 10 || t.length > 52) return '';
   if (JUNK.some((j) => t.includes(j))) return '';
+  if (/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u.test(t)) return '';
+  if (t.includes('｜')) return '';
+  if ((t.match(/，/g) || []).length >= 4) return '';
   return t;
 }
 
@@ -260,26 +264,19 @@ async function aiGenerate(pool, { base, model, key }) {
 }
 
 async function tryAI(pool) {
-  if (process.env.LLM_API_KEY) {
-    try {
-      const r = await aiGenerate(pool, {
-        base: process.env.LLM_BASE_URL || 'https://api.deepseek.com/v1',
-        model: process.env.LLM_MODEL || 'deepseek-chat',
-        key: process.env.LLM_API_KEY
-      });
-      return { ...r, engine: 'llm' };
-    } catch (e) { console.error('自定义模型失败：', e.message); DIAG.push('llm: ' + e.message); }
+  if (!process.env.LLM_API_KEY) return null;
+  try {
+    const r = await aiGenerate(pool, {
+      base: process.env.LLM_BASE_URL || 'https://api.deepseek.com/v1',
+      model: process.env.LLM_MODEL || 'deepseek-chat',
+      key: process.env.LLM_API_KEY
+    });
+    return { ...r, engine: 'llm' };
+  } catch (e) {
+    console.error('大模型失败：', e.message);
+    DIAG.push('llm: ' + e.message);
+    return null;
   }
-  if (process.env.GITHUB_TOKEN) {
-    const models = [process.env.GH_MODEL || 'openai/gpt-4o-mini', 'openai/gpt-4.1-mini', 'openai/gpt-4o'];
-    for (const model of models) {
-      try {
-        const r = await aiGenerate(pool, { base: 'https://models.github.ai/inference', model, key: process.env.GITHUB_TOKEN });
-        return { ...r, engine: 'github-models:' + model };
-      } catch (e) { console.error('GitHub Models 失败', model, e.message); DIAG.push(model + ': ' + e.message); }
-    }
-  }
-  return null;
 }
 
 async function saveDiag(date, engine, poolCount) {
