@@ -265,7 +265,7 @@ async function tryAI(pool) {
     } catch (e) { console.error('自定义模型失败：', e.message); }
   }
   if (process.env.GITHUB_TOKEN) {
-    const models = [process.env.GH_MODEL || 'gpt-4o-mini', 'gpt-4.1-mini', 'gpt-4o'];
+    const models = [process.env.GH_MODEL || 'openai/gpt-4o-mini', 'openai/gpt-4.1-mini', 'openai/gpt-4o'];
     for (const model of models) {
       try {
         const r = await aiGenerate(pool, { base: 'https://models.github.ai/inference', model, key: process.env.GITHUB_TOKEN });
@@ -278,20 +278,24 @@ async function tryAI(pool) {
 
 async function main() {
   const { date, generatedAt } = bjNow();
-  if (!process.env.FORCE) {
-    try {
-      const cur = JSON.parse(await readFile(OUT, 'utf8'));
-      if (cur.date === date && cur.topics && cur.topics.length === 7) {
-        console.log(`今天（${date}）已生成过，跳过，保留现有内容`);
-        return;
-      }
-    } catch (e) { /* 文件不存在时继续生成 */ }
+  let existing = null;
+  try { existing = JSON.parse(await readFile(OUT, 'utf8')); } catch (e) { /* 首次运行没有文件 */ }
+  const hasToday = existing && existing.date === date && Array.isArray(existing.topics) && existing.topics.length === 7;
+  if (!process.env.FORCE && hasToday) {
+    console.log(`今天（${date}）已生成过，跳过，保留现有内容`);
+    return;
   }
   const pool = await collect();
   if (pool.length < 10) throw new Error(`只抓到 ${pool.length} 条，不足 10 条，保留上一版`);
   let result = await tryAI(pool);
   let engine = result ? result.engine : 'rss';
-  if (!result) result = ruleBased(pool);
+  if (!result) {
+    if (hasToday && !process.env.ALLOW_RULE_OVERWRITE) {
+      console.log('大模型不可用，保留当天已有内容，不覆盖');
+      return;
+    }
+    result = ruleBased(pool);
+  }
   const out = { date, generatedAt, mode: 'cloud', engine, hot: result.hot, topics: result.topics };
   await mkdir(dirname(OUT), { recursive: true });
   await writeFile(OUT, JSON.stringify(out, null, 2) + '\n', 'utf8');
