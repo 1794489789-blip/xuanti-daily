@@ -1,9 +1,8 @@
 name: daily-push
 
 on:
-  push:
-    branches: [main]
   schedule:
+    # 北京时间 08:35 / 08:50 生成，9 点前就绪；09:20 兑底重跑
     - cron: '35 0 * * *'
     - cron: '50 0 * * *'
     - cron: '20 1 * * *'
@@ -29,7 +28,6 @@ jobs:
       - name: 生成当天 10 条
         run: node scripts/generate.mjs
         env:
-          FORCE: '1'
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
           LLM_MODEL: ${{ vars.LLM_MODEL }}
