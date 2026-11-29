@@ -1,17 +1,15 @@
 name: daily-push
 
 on:
-  schedule:
-    # GitHub 用 UTC；01:00 UTC = 北京时间 09:00，01:30 为补跑
-    - cron: '0 1 * * *'
-    - cron: '30 1 * * *'
+  push:
+    branches: [ci-test]
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: daily-push
+  group: daily-push-test
   cancel-in-progress: false
 
 jobs:
@@ -28,10 +26,6 @@ jobs:
 
       - name: 生成当天 10 条
         run: node scripts/generate.mjs
-        env:
-          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
-          LLM_MODEL: ${{ vars.LLM_MODEL }}
 
       - name: 提交更新
         run: |
@@ -41,6 +35,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "今天没有新内容，保留上一版"
           else
-            git commit -m "chore: daily push $(date -u +%Y-%m-%d)"
+            git commit -m "test: daily push $(date -u +%Y-%m-%d)"
             git push
           fi
