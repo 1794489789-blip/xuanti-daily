@@ -1,129 +1,86 @@
 {
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T20:32:00+08:00",
-  "mode": "cloud",
-  "engine": "rss",
+  "generatedAt": "2026-11-29T20:05:00+08:00",
+  "mode": "manual",
   "hot": [
     {
       "track": "A",
-      "source": "风闻",
-      "title": "常看AI漫剧脸，大脑真的会变傻？",
-      "heat": 4,
-      "note": "这件事的关键在哪"
-    },
-    {
-      "track": "B",
-      "source": "Sohu",
-      "title": "“一人”背后，站着什么？",
-      "heat": 4,
-      "note": "这件事的关键在哪"
+      "source": "第一财经 · 2026-11-29",
+      "title": "AI 短剧「千人一面」被平台新规盯上：角色脸不能再批量复制",
+      "heat": 5,
+      "note": "多家短剧平台出台新规整治「高频 AI 脸」，直接影响批量跑量的团队"
     },
     {
       "track": "A",
-      "source": "新浪网",
-      "title": "《落月长发》漫剧｜我的抖已经被知🐯的文刷屏了，又刷到一个长发美人[爱慕]，短篇 ​",
+      "source": "杭州日报 · 2026-11-29",
+      "title": "AI 短剧《持械入宋》登陆央视频微短剧频道",
       "heat": 4,
-      "note": "这件事的关键在哪"
+      "note": "主流平台开始收 AI 剧，可以讨论「进央视频意味着什么」"
+    },
+    {
+      "track": "B",
+      "source": "湖南省人民政府网 · 2026-11-25",
+      "title": "湖南推 OPC 社区「拎脑入驻」：零租工位、一址多照、沙盒监管",
+      "heat": 4,
+      "note": "政策型红利，适合做「哪些城市对一人公司最友好」"
     }
   ],
   "topics": [
     {
       "track": "A",
       "format": "video",
-      "title": "《渡東京》何屿川藤間悠真｜漫剧｜东京 一觉睡醒，十点半，而我不一样，十一点半",
-      "audience": "做 AI 漫剧的个人与中小团队",
-      "scores": {
-        "market": 4,
-        "fit": 4,
-        "cost": 4,
-        "potential": 5,
-        "durable": 3
-      },
-      "note": "这件事的关键在哪 · 来源：新浪网 · 11-29，发布前请人工判断"
+      "title": "为什么 AI 短剧里全是同一张脸：一张脸的成本账",
+      "audience": "做短剧制作与美术的人",
+      "scores": { "market": 5, "fit": 5, "cost": 4, "potential": 4, "durable": 3 },
+      "note": "第一财经：做一张脸耗时久、算力成本高，精品剧成本是「工厂型」的两三倍"
     },
     {
       "track": "A",
       "format": "video",
-      "title": "金发赛车手与黑发冠军，这组夜间同框张力拉满|紧急制动Brake one",
-      "audience": "做 AI 漫剧的个人与中小团队",
-      "scores": {
-        "market": 4,
-        "fit": 5,
-        "cost": 4,
-        "potential": 5,
-        "durable": 3
-      },
-      "note": "这件事的关键在哪 · 来源：新浪网 · 11-29，发布前请人工判断"
+      "title": "《持械入宋》进央视频：AI 剧开始被主流平台接纳了吗",
+      "audience": "关注平台风向的创作者",
+      "scores": { "market": 4, "fit": 5, "cost": 4, "potential": 4, "durable": 3 },
+      "note": "杭州日报：该剧 7 月 29 日在红果上线，改编自番茄小说同名作品"
     },
     {
       "track": "A",
       "format": "video",
-      "title": "靠演技拿捏疯批反派 Ai漫剧 关联微博视频号续航计划",
-      "audience": "做 AI 漫剧的个人与中小团队",
-      "scores": {
-        "market": 4,
-        "fit": 4,
-        "cost": 3,
-        "potential": 4,
-        "durable": 3
-      },
-      "note": "这件事的关键在哪 · 来源：微博 · 11-29，发布前请人工判断"
+      "title": "平台整治「高频 AI 脸」，批量跑量剧的路子要变了吗",
+      "audience": "做批量剧的运营与制片",
+      "scores": { "market": 5, "fit": 4, "cost": 4, "potential": 4, "durable": 3 },
+      "note": "第一财经：多家平台出新规，变化贯穿成片标准到制作流程"
     },
     {
       "track": "A",
       "format": "video",
-      "title": "AI漫剧公司壹横壹竖爆款后裁员：百人团队缩至30余人，技术红利快速贬值",
-      "audience": "做 AI 漫剧的个人与中小团队",
-      "scores": {
-        "market": 4,
-        "fit": 5,
-        "cost": 4,
-        "potential": 4,
-        "durable": 3
-      },
-      "note": "这件事的关键在哪 · 来源：虎嗅网 · 11-29，发布前请人工判断"
+      "title": "AI 真人漫剧起飞：仿真人主角正在抢真人短剧的饭碗",
+      "audience": "真人短剧从业者",
+      "scores": { "market": 4, "fit": 4, "cost": 3, "potential": 4, "durable": 3 },
+      "note": "新华网：2026 年初《斩仙台 AI 真人版》带火「AI 真人漫剧」这一形态"
     },
     {
       "track": "B",
       "format": "article",
-      "title": "OPC一人公司涌现，文创园区凭什么不被取代？",
-      "audience": "想低成本起步的个体创业者",
-      "scores": {
-        "market": 3,
-        "fit": 3,
-        "cost": 3,
-        "potential": 3,
-        "durable": 3
-      },
-      "note": "政策里能拿到什么 · 来源：东方财富 · 11-28，发布前请人工判断"
+      "title": "零租工位、一址多照：湖南给一人公司的「拎脑入驻」到底给什么",
+      "audience": "想低成本落地的个体创业者",
+      "scores": { "market": 4, "fit": 4, "cost": 4, "potential": 4, "durable": 3 },
+      "note": "湖南省政府网：符合条件可申请租金减免、零租工位、创业资金，另有登记注册、财税、法律咨询"
     },
     {
       "track": "B",
       "format": "article",
-      "title": "宿迁：从“给工位”到“给凤配翼”，讯飞玲珑OPC社区跑出创业加速度",
-      "audience": "想低成本起步的个体创业者",
-      "scores": {
-        "market": 3,
-        "fit": 4,
-        "cost": 4,
-        "potential": 3,
-        "durable": 3
-      },
-      "note": "政策里能拿到什么 · 来源：东方财富 · 11-27，发布前请人工判断"
+      "title": "全国 OPC 社区从 90 个涨到 800+：现在还值得挤进去吗",
+      "audience": "观望中的一人公司创业者",
+      "scores": { "market": 4, "fit": 4, "cost": 4, "potential": 4, "durable": 4 },
+      "note": "新浪财经：3 月约 90 个，8 月末超 800 个，覆盖 28 个省份、94 个城市"
     },
     {
       "track": "B",
       "format": "article",
-      "title": "成都市武侯·来凤数智文创OPC社区正式启动：“超级个体”有了文创主场",
-      "audience": "想低成本起步的个体创业者",
-      "scores": {
-        "market": 3,
-        "fit": 3,
-        "cost": 4,
-        "potential": 3,
-        "durable": 3
-      },
-      "note": "政策里能拿到什么 · 来源：新浪财经_金融信息服务商 · 11-27，发布前请人工判断"
+      "title": "雄安也开 OPC 中心：一人公司为什么成了各地招商的新抓手",
+      "audience": "关注区域政策的个体",
+      "scores": { "market": 3, "fit": 4, "cost": 4, "potential": 3, "durable": 3 },
+      "note": "China Daily：雄安新区新开一人公司中心（2026-11-28）"
     }
   ]
 }
