@@ -4,7 +4,6 @@ on:
   push:
     branches: [main]
   schedule:
-    # GitHub 用 UTC；提前到北京时间 08:35 / 08:50 生成，9 点前就绪；09:20 再补一次
     - cron: '35 0 * * *'
     - cron: '50 0 * * *'
     - cron: '20 1 * * *'
@@ -24,12 +23,10 @@ jobs:
     steps:
       - name: 拉取仓库
         uses: actions/checkout@v5
-
       - name: 准备 Node
         uses: actions/setup-node@v5
         with:
           node-version: '20'
-
       - name: 生成当天 10 条
         run: node scripts/generate.mjs
         env:
@@ -38,19 +35,17 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
           LLM_MODEL: ${{ vars.LLM_MODEL }}
-
       - name: 校验当天文件
         run: |
           node -e "const j=require('./daily/latest.json');if(j.hot.length!==3||j.topics.length!==7)process.exit(1);console.log('条数正常',j.date,j.engine)"
-
       - name: 提交更新
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add daily/latest.json
+          git add daily/latest.json daily/last-run.json
           if git diff --staged --quiet; then
-            echo "今天没有新内容，保留上一版"
+            echo "没有变化"
           else
-            git commit -m "test: ai push $(date -u +%Y-%m-%d)"
+            git commit -m "chore: daily run $(date -u +%Y-%m-%d)"
             git push
           fi

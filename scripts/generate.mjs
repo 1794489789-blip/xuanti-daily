@@ -1,11 +1,12 @@
 // 每天生成「7 条候选选题 + 3 条热点」，写入 daily/latest.json
-// 数据来源：Google News RSS + 36氪/钛媒体 RSS（真实标题与来源）
-// 生成优先级：LLM_API_KEY（自定义大模型）> GITHUB_TOKEN（GitHub Models 免费额度）> 规则版
+// 生成优先级：LLM_API_KEY（自定义大模型）> GITHUB_TOKEN（GitHub Models）> 规则版
 import { mkdir, writeFile, readFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const OUT = resolve(dirname(fileURLToPath(import.meta.url)), '../daily/latest.json');
+const DIAG_OUT = resolve(dirname(fileURLToPath(import.meta.url)), '../daily/last-run.json');
+const DIAG = [];
 const QUERIES = [
   { q: 'AI漫剧', track: 'A' },
   { q: 'AI短剧 成本', track: 'A' },
@@ -131,13 +132,14 @@ async function collect() {
   };
   for (const { q, track } of QUERIES) {
     try { add(await fetchFeed(q, track)); }
-    catch (e) { console.error('Google 抓取失败', q, e.message); }
+    catch (e) { console.error('Google 抓取失败', q, e.message); DIAG.push('google:' + q + ' ' + e.message); }
   }
   for (const f of FEEDS) {
     try { add(await fetchGenericFeed(f)); }
-    catch (e) { console.error('抓取失败', f.name, e.message); }
+    catch (e) { console.error('抓取失败', f.name, e.message); DIAG.push('feed:' + f.name + ' ' + e.message); }
   }
   console.log(`共抓到 ${pool.length} 条候选`);
+  DIAG.push('pool=' + pool.length);
   const cutoff = Date.now() - 96 * 3600 * 1000;
   const fresh = pool.filter((x) => x.time >= cutoff).sort((a, b) => b.time - a.time);
   return (fresh.length >= 10 ? fresh : pool.sort((a, b) => b.time - a.time)).slice(0, 30);
@@ -224,7 +226,11 @@ async function aiGenerate(pool, { base, model, key }) {
     }),
     signal: AbortSignal.timeout(90000)
   });
-  if (!res.ok) throw new Error('AI ' + res.status);
+  if (!res.ok) {
+    let detail = '';
+    try { detail = (await res.text()).slice(0, 200); } catch (e) {}
+    throw new Error('AI ' + res.status + ' ' + detail);
+  }
   const data = await res.json();
   let text = data.choices[0].message.content.trim();
   text = text.replace(/^```(?:json)?/i, '').replace(/```$/, '').trim();
@@ -262,7 +268,7 @@ async function tryAI(pool) {
         key: process.env.LLM_API_KEY
       });
       return { ...r, engine: 'llm' };
-    } catch (e) { console.error('自定义模型失败：', e.message); }
+    } catch (e) { console.error('自定义模型失败：', e.message); DIAG.push('llm: ' + e.message); }
   }
   if (process.env.GITHUB_TOKEN) {
     const models = [process.env.GH_MODEL || 'openai/gpt-4o-mini', 'openai/gpt-4.1-mini', 'openai/gpt-4o'];
@@ -270,10 +276,19 @@ async function tryAI(pool) {
       try {
         const r = await aiGenerate(pool, { base: 'https://models.github.ai/inference', model, key: process.env.GITHUB_TOKEN });
         return { ...r, engine: 'github-models:' + model };
-      } catch (e) { console.error('GitHub Models 失败', model, e.message); }
+      } catch (e) { console.error('GitHub Models 失败', model, e.message); DIAG.push(model + ': ' + e.message); }
     }
   }
   return null;
+}
+
+async function saveDiag(date, engine, poolCount) {
+  try {
+    await mkdir(dirname(DIAG_OUT), { recursive: true });
+    await writeFile(DIAG_OUT, JSON.stringify({
+      date, engine, pool: poolCount, errors: DIAG, at: new Date().toISOString()
+    }, null, 2) + '\n', 'utf8');
+  } catch (e) { console.error('写诊断失败', e.message); }
 }
 
 async function main() {
@@ -283,6 +298,7 @@ async function main() {
   const hasToday = existing && existing.date === date && Array.isArray(existing.topics) && existing.topics.length === 7;
   if (!process.env.FORCE && hasToday) {
     console.log(`今天（${date}）已生成过，跳过，保留现有内容`);
+    await saveDiag(date, 'skip', 0);
     return;
   }
   const pool = await collect();
@@ -292,6 +308,7 @@ async function main() {
   if (!result) {
     if (hasToday && !process.env.ALLOW_RULE_OVERWRITE) {
       console.log('大模型不可用，保留当天已有内容，不覆盖');
+      await saveDiag(date, 'kept', pool.length);
       return;
     }
     result = ruleBased(pool);
@@ -301,6 +318,7 @@ async function main() {
   await writeFile(OUT, JSON.stringify(out, null, 2) + '\n', 'utf8');
   console.log(`已生成 ${date}：${out.hot.length} 热点 / ${out.topics.length} 选题（${engine}）`);
   out.topics.forEach((t) => console.log('- ' + t.title));
+  await saveDiag(date, engine, pool.length);
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });
