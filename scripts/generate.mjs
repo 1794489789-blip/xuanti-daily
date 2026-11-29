@@ -18,7 +18,7 @@ function bjNow() {
   const bj = new Date(now.getTime() + 8 * 3600 * 1000);
   const p = (n) => String(n).padStart(2, '0');
   const date = `${bj.getUTCFullYear()}-${p(bj.getUTCMonth() + 1)}-${p(bj.getUTCDate())}`;
-  const generatedAt = `${date}T09:00:00+08:00`;
+  const generatedAt = `${date}T${p(bj.getUTCHours())}:${p(bj.getUTCMinutes())}:00+08:00`;
   return { date, generatedAt };
 }
 

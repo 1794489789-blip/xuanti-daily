@@ -2,9 +2,10 @@ name: daily-push
 
 on:
   schedule:
-    # GitHub 用 UTC；01:00 UTC = 北京时间 09:00，01:30 为补跑
-    - cron: '0 1 * * *'
-    - cron: '30 1 * * *'
+    # GitHub 用 UTC；提前到北京时间 08:35 / 08:50 生成，9 点前就绪；09:20 再补一次
+    - cron: '35 0 * * *'
+    - cron: '50 0 * * *'
+    - cron: '20 1 * * *'
   workflow_dispatch:
 
 permissions:
@@ -32,6 +33,10 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
           LLM_MODEL: ${{ vars.LLM_MODEL }}
+
+      - name: 校验当天文件
+        run: |
+          node -e "const j=require('./daily/latest.json');if(j.hot.length!==3||j.topics.length!==7)process.exit(1);console.log('条数正常',j.date)"
 
       - name: 提交更新
         run: |
