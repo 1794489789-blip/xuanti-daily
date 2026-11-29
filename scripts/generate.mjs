@@ -1,5 +1,5 @@
 // 每天生成「7 条候选选题 + 3 条热点」，写入 daily/latest.json
-// 数据来源：Google News RSS（真实标题与来源）；若配置了 LLM_API_KEY，则用大模型加工成选题
+// 数据来源：Google News RSS + 36氪/钛媒体 RSS（真实标题与来源）；若配置了 LLM_API_KEY，则用大模型加工成选题
 import { mkdir, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -32,13 +32,13 @@ function decode(s) {
     .trim();
 }
 
-function parseItems(xml) {
+function parseItems(xml, fallbackSource) {
   const items = [];
   const blocks = xml.match(/<item>[\s\S]*?<\/item>/g) || [];
   for (const b of blocks) {
     const title = decode((b.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || '');
     const pub = decode((b.match(/<pubDate>([\s\S]*?)<\/pubDate>/) || [])[1] || '');
-    const source = decode((b.match(/<source[^>]*>([\s\S]*?)<\/source>/) || [])[1] || 'Google News');
+    const source = decode((b.match(/<source[^>]*>([\s\S]*?)<\/source>/) || [])[1] || '') || fallbackSource || 'Google News';
     if (!title) continue;
     const t = new Date(pub);
     items.push({ title, source, time: isNaN(t.getTime()) ? 0 : t.getTime() });
@@ -46,12 +46,52 @@ function parseItems(xml) {
   return items;
 }
 
-async function fetchFeed(query) {
+const FEEDS = [
+  { url: 'https://36kr.com/feed', name: '36氪' },
+  { url: 'https://www.tmtpost.com/rss.xml', name: '钛媒体' }
+];
+const KEYWORDS = {
+  A: ['漫剧', 'AI短剧', 'AI 短剧', '短剧', 'AI剧', '仿真人'],
+  B: ['一人公司', 'OPC', '手搓', '独立开发', '副业', '创业']
+};
+
+async function fetchText(url, tries = 2) {
+  let lastErr;
+  for (let i = 0; i < tries; i++) {
+    try {
+      const res = await fetch(url, {
+        signal: AbortSignal.timeout(15000),
+        headers: { 'User-Agent': 'Mozilla/5.0 (compatible; xuanti-daily/1.0)' }
+      });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const text = await res.text();
+      if (!text || text.length < 200) throw new Error('返回内容为空');
+      return text;
+    } catch (e) {
+      lastErr = e;
+      if (i + 1 < tries) await new Promise((r) => setTimeout(r, 2500));
+    }
+  }
+  throw lastErr;
+}
+
+async function fetchFeed(query, track) {
   const url = 'https://news.google.com/rss/search?q=' + encodeURIComponent(query) +
     '&hl=zh-CN&gl=CN&ceid=CN:zh-Hans';
-  const res = await fetch(url, { signal: AbortSignal.timeout(20000), headers: { 'User-Agent': 'Mozilla/5.0' } });
-  if (!res.ok) throw new Error('RSS ' + res.status);
-  return parseItems(await res.text());
+  return parseItems(await fetchText(url)).map((it) => ({ ...it, track }));
+}
+
+function trackOf(title) {
+  for (const k of KEYWORDS.A) if (title.includes(k)) return 'A';
+  for (const k of KEYWORDS.B) if (title.includes(k)) return 'B';
+  return '';
+}
+
+async function fetchGenericFeed(feed) {
+  const items = parseItems(await fetchText(feed.url), feed.name);
+  return items
+    .map((it) => ({ ...it, track: trackOf(it.title) }))
+    .filter((it) => it.track);
 }
 
 const norm = (s) => s.replace(/\s*-\s*[^-]{1,20}$/, '').replace(/[^\u4e00-\u9fa5a-zA-Z0-9]/g, '').slice(0, 40);
@@ -61,18 +101,23 @@ const pick = (arr, seed) => arr[seed % arr.length];
 async function collect() {
   const pool = [];
   const seen = new Set();
-  for (const { q, track } of QUERIES) {
-    let items = [];
-    try { items = await fetchFeed(q); }
-    catch (e) { console.error('抓取失败', q, e.message); continue; }
+  const add = (items) => {
     for (const it of items) {
       const key = norm(it.title);
-      if (!key || seen.has(key)) continue;
+      if (!key || !it.track || seen.has(key)) continue;
       seen.add(key);
-      const headline = it.title.replace(/\s+-\s+[^-]{1,24}$/, '').trim();
-      pool.push({ ...it, headline, track });
+      pool.push({ ...it, headline: it.title.replace(/\s+-\s+[^-]{1,24}$/, '').trim() });
     }
+  };
+  for (const { q, track } of QUERIES) {
+    try { add(await fetchFeed(q, track)); }
+    catch (e) { console.error('Google 抓取失败', q, e.message); }
   }
+  for (const f of FEEDS) {
+    try { add(await fetchGenericFeed(f)); }
+    catch (e) { console.error('抓取失败', f.name, e.message); }
+  }
+  console.log(`共抓到 ${pool.length} 条候选`);
   const cutoff = Date.now() - 96 * 3600 * 1000;
   const fresh = pool.filter((x) => x.time >= cutoff).sort((a, b) => b.time - a.time);
   return (fresh.length >= 10 ? fresh : pool.sort((a, b) => b.time - a.time)).slice(0, 30);
@@ -180,7 +225,7 @@ async function llmBased(pool) {
 async function main() {
   const { date, generatedAt } = bjNow();
   const pool = await collect();
-  if (!pool.length) throw new Error('没有抓到任何头条，保留上一版');
+  if (pool.length < 10) throw new Error(`只抓到 ${pool.length} 条，不足 10 条，保留上一版`);
   let result;
   let engine = 'rss';
   if (process.env.LLM_API_KEY) {

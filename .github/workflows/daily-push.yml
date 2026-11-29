@@ -2,8 +2,9 @@ name: daily-push
 
 on:
   schedule:
-    # GitHub 用 UTC；01:00 UTC = 北京时间 09:00
+    # GitHub 用 UTC；01:00 UTC = 北京时间 09:00，01:30 为补跑
     - cron: '0 1 * * *'
+    - cron: '30 1 * * *'
   workflow_dispatch:
 
 permissions:
@@ -18,10 +19,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 拉取仓库
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: 准备 Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: '20'
 
