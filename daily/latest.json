@@ -1,69 +1,41 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T10:52:00+08:00",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T10:03:00+08:00",
   "mode": "cloud",
   "engine": "llm",
   "hot": [
     {
       "track": "A",
-      "source": "钛媒体",
-      "title": "对话《长生无忌》制作人：普通人AI做漫剧赚钱吗？",
+      "source": "东方财富网",
+      "title": "AI短剧单部成本降至10万元，中小团队入场窗口打开",
       "heat": 5,
-      "note": "播放过亿的案例+制作人亲述，直接回答普通人最关心的变现问题，选题自带流量。"
+      "note": "成本数据来自方汉公开表态，是当前AI短剧商业化最硬的锚点，适合做成本拆解与团队访谈。"
     },
     {
       "track": "A",
-      "source": "同花顺",
-      "title": "微短剧治理转向全量人审，批量AI剧模式走到尽头",
-      "heat": 4,
-      "note": "监管转向分发端和全量人审，直接影响AI漫剧批量生产模式，是行业拐点信号。"
+      "source": "经济观察网",
+      "title": "红果一天仅上线500部AI剧，广电总局首提同质化治理",
+      "heat": 5,
+      "note": "平台缩量与监管新口径同时出现，直接决定AI漫剧选题与产能策略，时效性强。"
     },
     {
       "track": "B",
-      "source": "新华网",
-      "title": "一人公司破壁记：邻居也能帮着“找客户”？",
-      "heat": 5,
-      "note": "央媒聚焦一人公司社区互助模式，案例具体可复制，对创业者有强参考价值。"
+      "source": "RFI",
+      "title": "法媒关注中国AI一人公司：一个人如何跑通数字生意",
+      "heat": 4,
+      "note": "外媒视角给一人公司赛道提供国际化叙事，适合做案例盘点与模式对比。"
     }
   ],
   "topics": [
     {
       "track": "A",
       "format": "video",
-      "title": "单部成本千元，AI短剧还是普通人的好生意吗",
-      "audience": "想低成本试水AI短剧的个体创作者",
-      "note": "依据Sohu头条：单部成本千元，监管收紧，一人短剧对普通人是否是门好生意。",
-      "scores": {
-        "market": 4,
-        "fit": 5,
-        "cost": 5,
-        "potential": 4,
-        "durable": 3
-      }
-    },
-    {
-      "track": "A",
-      "format": "article",
-      "title": "AI演员实名黄V认证还走红毯，虚拟角色走向台前",
-      "audience": "关注AI内容生态的漫剧从业者与粉丝",
-      "note": "依据风闻头条：AI演员在微博实名黄V认证，还要线下走红毯。",
-      "scores": {
-        "market": 4,
-        "fit": 4,
-        "cost": 4,
-        "potential": 5,
-        "durable": 3
-      }
-    },
-    {
-      "track": "A",
-      "format": "video",
-      "title": "《万妖图录传》登陆影院开票即空，AI漫剧最高峰做对了什么",
-      "audience": "AI漫剧创作者与行业观察者",
-      "note": "依据驱动之家头条：AI漫剧公认最高峰《万妖图录传》登陆影院，开票即被抢空。",
+      "title": "10万元拍一部AI短剧：钱花在哪、省在哪",
+      "audience": "想入局AI短剧的中小团队与个人创作者",
+      "note": "依据方汉公开的单部成本约10万元说法，可做成本结构拆解与实拍对比。",
       "scores": {
         "market": 5,
-        "fit": 4,
+        "fit": 5,
         "cost": 3,
         "potential": 5,
         "durable": 4
@@ -72,27 +44,55 @@
     {
       "track": "A",
       "format": "article",
-      "title": "微短剧全量人审落地，批量AI剧模式为何走到尽头",
-      "audience": "AI短剧批量生产者与运营者",
-      "note": "依据同花顺头条：微短剧治理转向全量人审，批量AI剧模式走到尽头；另有多条监管收紧报道。",
+      "title": "一天500部AI剧之后：同质化治理下怎么选题",
+      "audience": "AI漫剧编剧与内容策划",
+      "note": "依据红果一天仅上线500部AI剧、广电总局首次将同质化单列治理重点，选题策略需重估。",
+      "scores": {
+        "market": 5,
+        "fit": 5,
+        "cost": 5,
+        "potential": 4,
+        "durable": 4
+      }
+    },
+    {
+      "track": "A",
+      "format": "video",
+      "title": "大三工科生做AI漫剧创收300万，他靠什么",
+      "audience": "学生创作者与兼职做AI漫剧的年轻人",
+      "note": "依据中国青年网报道的大三工科生入局AI漫剧创收300万，并讨论人的不可替代性。",
+      "scores": {
+        "market": 4,
+        "fit": 5,
+        "cost": 4,
+        "potential": 5,
+        "durable": 3
+      }
+    },
+    {
+      "track": "A",
+      "format": "article",
+      "title": "互动体验会不会是AI内容的下一个爆款品类",
+      "audience": "AI内容产品经理与短剧平台运营",
+      "note": "依据36Kr提出下一个爆款AI内容品类藏在互动体验中，可结合AI漫剧做形态分析。",
       "scores": {
         "market": 4,
         "fit": 4,
-        "cost": 4,
-        "potential": 4,
+        "cost": 3,
+        "potential": 5,
         "durable": 4
       }
     },
     {
       "track": "B",
       "format": "article",
-      "title": "北京亦庄一人公司超级派：一座城如何托举一个人的公司",
-      "audience": "寻求政策与社区支持的 solo 创业者",
-      "note": "依据北京市政府门户网站头条：北京亦庄OPC超级派暨iCAN2026全国总决赛侧记，主题为一个人的公司一座城的托举。",
+      "title": "武汉一人公司每年最高300万算力券怎么领",
+      "audience": "武汉及湖北地区的一人公司创业者",
+      "note": "依据湖北日报报道武汉一人公司也能领算力券、每年最高补贴300万元，属可操作政策信息。",
       "scores": {
         "market": 4,
         "fit": 5,
-        "cost": 4,
+        "cost": 5,
         "potential": 4,
         "durable": 4
       }
@@ -100,29 +100,29 @@
     {
       "track": "B",
       "format": "video",
-      "title": "昆明官渡黑客松：用AI赋能一人公司创业实战",
-      "audience": "想通过赛事和AI工具启动一人公司的青年",
-      "note": "依据光明网头条：昆明官渡区启动“官鸥黑客松”赛事，以AI赋能“一人公司”创业。",
-      "scores": {
-        "market": 3,
-        "fit": 4,
-        "cost": 4,
-        "potential": 4,
-        "durable": 3
-      }
-    },
-    {
-      "track": "B",
-      "format": "article",
-      "title": "从产业集群到一人公司，松江洞泾的AI小镇协同路径",
-      "audience": "关注区域创业生态与AI小镇模式的政策研究者",
-      "note": "依据Sohu头条：从产业集群到一人公司，松江洞泾蹚出AI小镇协同创新新路径。",
+      "title": "从产业集群到一人公司：松江AI小镇在做什么",
+      "audience": "关注AI创业生态的地方园区与独立开发者",
+      "note": "依据新浪网报道松江洞泾从产业集群到一人公司蹚出AI小镇协同创新路径。",
       "scores": {
         "market": 3,
         "fit": 4,
         "cost": 4,
         "potential": 4,
         "durable": 4
+      }
+    },
+    {
+      "track": "B",
+      "format": "article",
+      "title": "单部成本千元的一人短剧，还是普通人的好生意吗",
+      "audience": "想用低成本试水短剧的个体创业者",
+      "note": "依据Sohu报道单部成本千元、监管收紧，讨论一人短剧对普通人是否仍是好生意。",
+      "scores": {
+        "market": 4,
+        "fit": 5,
+        "cost": 5,
+        "potential": 4,
+        "durable": 3
       }
     }
   ]
