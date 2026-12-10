@@ -1,108 +1,108 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T09:57:00+08:00",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T10:26:00+08:00",
   "mode": "cloud",
   "engine": "llm",
   "hot": [
     {
-      "track": "A",
-      "source": "流媒体网",
-      "title": "AI漫剧一键流跑通，每分钟成本压到30元",
-      "heat": 5,
-      "note": "成本锚点明确，可拆解为降本方法论，对制作方和想入局者都有强吸引力。"
-    },
-    {
       "track": "B",
       "source": "人民网－江苏频道",
-      "title": "南京一人公司潮生，单人创业成新趋势",
-      "heat": 4,
-      "note": "官方媒体背书的一人公司现象，适合做趋势解读和实操指南，B赛道核心选题。"
+      "title": "南京一人公司潮：AI工具把创业门槛打到多低",
+      "heat": 5,
+      "note": "官方媒体定调一人公司现象，有城市样本和趋势判断，适合做B赛道开篇或系列锚点。"
     },
     {
       "track": "A",
-      "source": "ThePaper.cn",
-      "title": "AI挤压传统动画公司，自救路径引关注",
+      "source": "央广网",
+      "title": "21岁女生做AI漫剧还清负债：爆款背后是什么",
+      "heat": 5,
+      "note": "真实人物+债务反转+AI漫剧风口，故事性强、情绪浓度高，适合视频化。"
+    },
+    {
+      "track": "A",
+      "source": "中华网",
+      "title": "男频团队做出最火AI女频剧，成本仅10万起",
       "heat": 4,
-      "note": "冲突感强，传统动画与AI的博弈是行业痛点，适合深度分析或访谈。"
+      "note": "反常识切入（男频做女频）+明确成本数字，能拆解AI漫剧的选题与成本结构。"
     }
   ],
   "topics": [
     {
       "track": "A",
       "format": "video",
-      "title": "一分钟成本100元，AI综艺是怎么做出来的",
-      "audience": "想低成本试水AI内容的中小团队和自媒体人",
-      "note": "依据36Kr报道，AI综艺成本低至每分钟100元，可拆解制作流程和成本结构。",
+      "title": "健康科普撞上AI漫剧：后宫娘娘减重记拆解",
+      "audience": "健康科普机构、政务号运营、AI漫剧新手",
+      "note": "川观新闻已报道《后宫减重记》用AI漫剧做体重管理科普，说明垂类科普+宫斗壳子可复制。",
+      "scores": {
+        "market": 4,
+        "fit": 5,
+        "cost": 4,
+        "potential": 4,
+        "durable": 4
+      }
+    },
+    {
+      "track": "A",
+      "format": "article",
+      "title": "日本手握几十万漫画IP，AI漫剧为何没爆",
+      "audience": "IP方、漫剧创业者、出海内容团队",
+      "note": "澎湃专访和雅文化CEO金光国，直接对比中日AI漫剧落地差异，有信息差价值。",
+      "scores": {
+        "market": 4,
+        "fit": 4,
+        "cost": 5,
+        "potential": 4,
+        "durable": 4
+      }
+    },
+    {
+      "track": "A",
+      "format": "video",
+      "title": "一分钟成本100元：AI综艺和AI漫剧的账怎么算",
+      "audience": "内容制作人、MCN、想入局的个体创作者",
+      "note": "澎湃报道AI综艺一分钟成本低至100元，可与AI漫剧成本横向对比做选题。",
+      "scores": {
+        "market": 4,
+        "fit": 4,
+        "cost": 4,
+        "potential": 4,
+        "durable": 3
+      }
+    },
+    {
+      "track": "A",
+      "format": "article",
+      "title": "动物流短剧播放8.8亿后，同质化和监管怎么破",
+      "audience": "短剧编剧、平台运营、AI漫剧制作方",
+      "note": "虎嗅提到《螳螂进化》抖音播放超8.8亿，同时点出同质化与监管，适合做风险与差异化分析。",
+      "scores": {
+        "market": 4,
+        "fit": 4,
+        "cost": 5,
+        "potential": 4,
+        "durable": 4
+      }
+    },
+    {
+      "track": "B",
+      "format": "article",
+      "title": "OPC超级个体孵化在渝推出：一人公司需要什么服务",
+      "audience": "一人公司创业者、地方孵化器、园区运营",
+      "note": "凤凰网报道重庆推出OPC超级个体创业孵化模式，可拆解一人公司所需的基础设施。",
       "scores": {
         "market": 4,
         "fit": 5,
         "cost": 5,
         "potential": 4,
-        "durable": 3
-      }
-    },
-    {
-      "track": "A",
-      "format": "article",
-      "title": "AI漫剧进影院，能抢到国漫的蛋糕吗",
-      "audience": "关注国漫和院线新形态的从业者与投资者",
-      "note": "依据Sohu报道头部AI漫剧进军院线，以及长江网武汉影院引入AI漫剧，可分析院线场景机会。",
-      "scores": {
-        "market": 4,
-        "fit": 4,
-        "cost": 3,
-        "potential": 5,
-        "durable": 4
-      }
-    },
-    {
-      "track": "A",
-      "format": "video",
-      "title": "跟着抽卡师学抽卡，AI漫剧是这样造出来的",
-      "audience": "对AI漫剧制作好奇的普通观众和入门创作者",
-      "note": "依据厦门网报道抽卡师职业，可做职业探访或流程演示，具象化AI漫剧生产。",
-      "scores": {
-        "market": 4,
-        "fit": 5,
-        "cost": 4,
-        "potential": 4,
-        "durable": 3
-      }
-    },
-    {
-      "track": "A",
-      "format": "article",
-      "title": "AI互动剧角色要死了，观众一句话能救吗",
-      "audience": "互动叙事爱好者和AI剧产品经理",
-      "note": "依据Enjoy出海报道AI互动剧的观众干预机制，可探讨互动叙事的新可能。",
-      "scores": {
-        "market": 3,
-        "fit": 4,
-        "cost": 3,
-        "potential": 5,
-        "durable": 4
-      }
-    },
-    {
-      "track": "B",
-      "format": "article",
-      "title": "OPC超级个体孵化模式在渝推出，单人创业新路径",
-      "audience": "想独立创业但缺资源的一人公司潜在玩家",
-      "note": "依据凤凰网报道OPC超级个体创业孵化模式在渝推出，可解读模式细节和适用人群。",
-      "scores": {
-        "market": 4,
-        "fit": 5,
-        "cost": 4,
-        "potential": 5,
         "durable": 4
       }
     },
     {
       "track": "B",
       "format": "video",
-      "title": "中关村门头沟园大管家，一人公司服务怎么送",
-      "audience": "关注创业扶持政策的一人公司创业者和园区运营者",
-      "note": "依据北京市政府门户网站报道门头沟园探索一人公司社区服务机制，可实地探访服务内容。",
+      "title": "AI一人公司要有社区管家，温州这个模式能复制吗",
+      "audience": "一人公司创业者、社区运营方、政策观察者",
+      "note": "温州新闻网提到AI一人公司将有自己的社区管家，是B赛道少见的服务生态案例。",
       "scores": {
         "market": 3,
         "fit": 4,
@@ -114,14 +114,14 @@
     {
       "track": "B",
       "format": "article",
-      "title": "AI时代单人创业，南京一人公司潮的启示",
-      "audience": "正在考虑单干的内容创作者和产品人",
-      "note": "依据人民网江苏频道报道南京一人公司潮生，结合OPC模式可做趋势与实操结合的分析。",
+      "title": "从南京一人公司潮看AI时代单人创业的冷与热",
+      "audience": "准备单干的职场人、自由职业者、创业政策研究者",
+      "note": "人民网江苏频道报道南京一人公司向潮生，可与重庆、温州案例串成一人公司城市观察。",
       "scores": {
         "market": 4,
         "fit": 5,
-        "cost": 4,
-        "potential": 5,
+        "cost": 5,
+        "potential": 4,
         "durable": 4
       }
     }
