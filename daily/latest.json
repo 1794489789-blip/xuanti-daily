@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T10:43:00+08:00",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T10:15:00+08:00",
   "mode": "cloud",
   "engine": "llm",
   "hot": [
     {
-      "track": "B",
-      "source": "中华网",
-      "title": "90后女子靠AI宠物视频副业月入超10万",
-      "heat": 5,
-      "note": "副业变现路径清晰，差异化IP突围有样本价值，适合拆解成一人公司实操案例。"
-    },
-    {
       "track": "A",
       "source": "中国新闻网",
-      "title": "AI漫剧爆火：有人为圆梦卖房，有人三个月就得转型",
+      "title": "AI漫剧三个月就得转型？",
       "heat": 5,
-      "note": "行业冷热反差强烈，圆梦与转型的冲突自带故事性，适合做深度观察。"
+      "note": "“有人卖房、有人三个月转型”是行业最真实的焦虑切口，适合做职业生存类选题，能同时吸引想入局和已入局的人。"
     },
     {
       "track": "A",
-      "source": "上观新闻",
-      "title": "AI短剧超9成半年内回不了本，影视行业要变剧本中心制？",
+      "source": "ThePaper.cn",
+      "title": "AI跑量剧被清算，内容农场到头了？",
       "heat": 4,
-      "note": "回本难与剧本中心制指向行业结构性变化，数据具体，适合做趋势分析。"
+      "note": "平台清算跑量剧直接改变供给端玩法，是创作者最关心的规则变化，适合做趋势判断和实操避坑。"
+    },
+    {
+      "track": "B",
+      "source": "中华网",
+      "title": "90后女生AI宠物视频月入10万",
+      "heat": 4,
+      "note": "副业月入超10万且靠差异化IP突围，是B赛道少见的可验证案例，适合拆解一人公司从0到1的路径。"
     }
   ],
   "topics": [
     {
       "track": "A",
       "format": "video",
-      "title": "卖房圆梦AI漫剧，三个月后他为何转型",
-      "audience": "想入局AI漫剧的个体创作者",
-      "note": "依据中国新闻网报道，有人为圆梦卖房，有人三个月就得转型，真实人物冲突适合视频叙事。",
+      "title": "AI漫剧编剧：暴富神话退场后靠什么吃饭",
+      "audience": "想转行做AI漫剧编剧的从业者和兼职创作者",
+      "note": "依据Sohu报道“AI漫剧编剧从暴富神话到回归职业常态”，以及中国新闻网“有人三个月就得转型”，切职业化转型。",
       "scores": {
         "market": 4,
         "fit": 5,
-        "cost": 3,
+        "cost": 4,
         "potential": 4,
         "durable": 4
       }
@@ -44,85 +44,85 @@
     {
       "track": "A",
       "format": "article",
-      "title": "单集算力成本超千元，AI短剧免费逻辑还能走多远",
-      "audience": "AI短剧制作团队与平台运营者",
-      "note": "依据新浪网报道，AI短剧单集算力成本达1000元以上，从业者不希望作品被看成免费。",
+      "title": "AI短剧出海：两个韩国男人怎么解开困境",
+      "audience": "做短剧出海的内容团队和平台运营",
+      "note": "依据创业邦“两个韩国男人，解开AI短剧出海困境”，聚焦出海本地化与团队打法。",
       "scores": {
         "market": 4,
         "fit": 4,
-        "cost": 2,
-        "potential": 4,
+        "cost": 4,
+        "potential": 5,
         "durable": 4
       }
     },
     {
       "track": "A",
       "format": "video",
-      "title": "27位残障青年做出5800万热度AI短剧",
-      "audience": "关注AI创作与社会价值的观众",
-      "note": "依据ThePaper.cn报道，红果纪录片讲述27位残障青年创作5800万热度AI短剧的故事。",
-      "scores": {
-        "market": 4,
-        "fit": 5,
-        "cost": 3,
-        "potential": 4,
-        "durable": 5
-      }
-    },
-    {
-      "track": "A",
-      "format": "article",
-      "title": "分镜级提示词锚点：AI漫剧高效生产的方法论",
-      "audience": "AI漫剧一线创作者与制作流程设计者",
-      "note": "依据CSDN文章，分镜级提示词锚点设计是AI漫剧高效核心，方法论可直接复用。",
-      "scores": {
-        "market": 4,
-        "fit": 5,
-        "cost": 2,
-        "potential": 4,
-        "durable": 4
-      }
-    },
-    {
-      "track": "B",
-      "format": "article",
-      "title": "AI宠物视频月入10万，差异化IP如何跑通",
-      "audience": "想做AI副业的一人公司创业者",
-      "note": "依据中华网报道，90后女子靠AI宠物视频副业月入超10万，坚持差异化IP成功突围。",
+      "title": "AI短剧成本大降：联想即梦英特尔推一体机",
+      "audience": "中小短剧制作团队和预算有限的创作者",
+      "note": "依据新浪财经“联想联合即梦、英特尔推AIGC一体机，AI短剧制作成本有望大降”，切工具降本实操。",
       "scores": {
         "market": 5,
-        "fit": 5,
+        "fit": 4,
         "cost": 3,
         "potential": 4,
+        "durable": 3
+      }
+    },
+    {
+      "track": "A",
+      "format": "article",
+      "title": "AI漫剧虚拟人：从剧本到可运营数字资产",
+      "audience": "想做IP沉淀的漫剧制作人和MCN运营",
+      "note": "依据CSDN“AI漫剧虚拟人制作全流程：从剧本到可运营数字资产的工程实践”，切资产化而非一次性跑量。",
+      "scores": {
+        "market": 4,
+        "fit": 4,
+        "cost": 3,
+        "potential": 5,
         "durable": 4
       }
     },
     {
       "track": "B",
       "format": "video",
-      "title": "雄安OPC社区如何让一人公司轻装上阵",
-      "audience": "关注一人公司政策与社区支持的创业者",
-      "note": "依据河北广播电视台报道，雄安新区OPC社区让一人公司创业者轻装上阵。",
+      "title": "一人公司返乡：用AI产品帮本地企业提效",
+      "audience": "想返乡或下沉市场创业的独立开发者",
+      "note": "依据新浪网“走进一人公司｜返乡创业 以AI产品助企发展”，切一人公司在地化生存样本。",
       "scores": {
-        "market": 3,
+        "market": 4,
+        "fit": 5,
+        "cost": 4,
+        "potential": 4,
+        "durable": 4
+      }
+    },
+    {
+      "track": "B",
+      "format": "article",
+      "title": "AI负责效率人负责意图：手搓经济的价值高地",
+      "audience": "关注一人公司和新业态的创业者与投资人",
+      "note": "依据FX168财经“手搓经济之问：当AI负责效率，人负责意图，下一轮价值高地在哪”，切创业定位方法论。",
+      "scores": {
+        "market": 4,
         "fit": 4,
-        "cost": 3,
+        "cost": 5,
         "potential": 4,
         "durable": 5
       }
     },
     {
       "track": "B",
-      "format": "article",
-      "title": "数字游民突破800万，一人公司靠AI怎么活",
-      "audience": "数字游民与AI一人公司实践者",
-      "note": "依据rceo.cn报道，数字游民突破800万，宁波圆桌聊了四份AI时代一人公司样本。",
+      "format": "video",
+      "title": "AI智能体副业：从技术栈到变现路径拆解",
+      "audience": "有技术背景想做副业的程序员和独立开发者",
+      "note": "依据CSDN“AI智能体副业实战指南：从技术栈到变现路径全解析”及“陪跑营”内容，切可复制的副业路径。",
       "scores": {
         "market": 4,
-        "fit": 5,
-        "cost": 2,
+        "fit": 4,
+        "cost": 4,
         "potential": 4,
-        "durable": 4
+        "durable": 3
       }
     }
   ]
