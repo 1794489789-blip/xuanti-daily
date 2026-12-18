@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T09:34:00+08:00",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T09:35:00+08:00",
   "mode": "cloud",
   "engine": "llm",
   "hot": [
     {
-      "track": "A",
-      "source": "凤凰网",
-      "title": "建筑工七年抖音经验，AI短剧亏掉五六十万",
-      "heat": 5,
-      "note": "真实亏损案例自带冲突和警示价值，适合做“入局前必算的账”类内容，比讲红利更能留住人。"
-    },
-    {
       "track": "B",
-      "source": "四川新闻",
-      "title": "90后博士一人公司一年三轮融资",
+      "source": "川观新闻",
+      "title": "90后博士一人公司一年变18人团队",
       "heat": 5,
-      "note": "一人公司+融资的稀缺组合，能打破“单干做不大”的刻板印象，适合做人物拆解和路径复盘。"
+      "note": "一人公司不是永远一个人，从1到18的组织扩张路径是B赛道最缺的真实案例，可拆成系列。"
     },
     {
       "track": "A",
-      "source": "36Kr",
-      "title": "95%短剧亏损，他靠一部AI短剧卖50万美金",
+      "source": "ThePaper.cn",
+      "title": "AI短剧成本降了反而更难赚钱",
+      "heat": 5,
+      "note": "成本下降与盈利恶化并存的悖论，直接切中创作者和平台方的经营焦虑，适合做深度拆解。"
+    },
+    {
+      "track": "A",
+      "source": "中国新闻网",
+      "title": "AI漫剧抽卡师在盲盒里找镜头",
       "heat": 4,
-      "note": "逆势盈利样本能直接回答“钱从哪来”，适合做海外变现路径拆解，避开空谈行业大盘。"
+      "note": "抽卡师是AI漫剧工业化催生的新工种，人物具体、场景可拍，适合做职业纪实短片。"
     }
   ],
   "topics": [
     {
       "track": "A",
       "format": "video",
-      "title": "AI短剧成本降了，为什么反而更难赚钱",
-      "audience": "刚入局AI短剧、准备投钱做剧的小团队和个体创作者",
-      "note": "依据ThePaper.cn两篇报道：新规之后谁能拿走利润、制作成本降了反而更难赚钱，可做成本结构与利润分配拆解。",
+      "title": "抽卡师的一天：在盲盒里找镜头",
+      "audience": "想入行AI漫剧的创作者、影视后期从业者",
+      "note": "中国新闻网报道了AI漫剧“抽卡师”这一新工种，称其在“盲盒”里找镜头，人物和场景都具体可拍。",
       "scores": {
-        "market": 5,
+        "market": 4,
         "fit": 5,
         "cost": 4,
         "potential": 4,
@@ -43,86 +43,86 @@
     },
     {
       "track": "A",
+      "format": "article",
+      "title": "AI短剧成本降了，钱为什么更难赚",
+      "audience": "AI短剧制作方、平台运营、投资关注者",
+      "note": "ThePaper.cn提出“AI短剧制作成本降了，为什么反而更难赚钱了”，是行业经营层面的核心矛盾。",
+      "scores": {
+        "market": 5,
+        "fit": 5,
+        "cost": 3,
+        "potential": 5,
+        "durable": 4
+      }
+    },
+    {
+      "track": "A",
       "format": "video",
-      "title": "AI漫剧抽卡师：在盲盒里找镜头的人",
-      "audience": "想了解AI漫剧生产流程的编剧、分镜和后期从业者",
-      "note": "依据正观新闻“抽卡师”报道，聚焦一个具体新岗位，能拍出工作现场和职业门槛。",
+      "title": "观众开始挑AI演员的眼神真假",
+      "audience": "AI短剧导演、表演指导、内容品控",
+      "note": "手机新浪网提到“以前看AI短剧是看热闹，现在却开始挑眼神真假了”，说明观众审美门槛在提高。",
       "scores": {
         "market": 4,
+        "fit": 4,
+        "cost": 4,
+        "potential": 4,
+        "durable": 4
+      }
+    },
+    {
+      "track": "A",
+      "format": "article",
+      "title": "微短剧侵权赔偿到底该怎么算",
+      "audience": "短剧制片人、法务、平台内容审核",
+      "note": "海报新闻提出“千亿赛道的赔偿之问：微短剧侵权，究竟该赔多少”，是行业规模化后的合规痛点。",
+      "scores": {
+        "market": 4,
+        "fit": 4,
+        "cost": 3,
+        "potential": 4,
+        "durable": 5
+      }
+    },
+    {
+      "track": "B",
+      "format": "article",
+      "title": "一人公司从1人做到18人做对了什么",
+      "audience": "一人公司创业者、早期团队创始人",
+      "note": "川观新闻提到90后博士的“一人公司”一年成长为18人团队，新浪网也报道其一年拿下三轮融资。",
+      "scores": {
+        "market": 5,
         "fit": 5,
+        "cost": 3,
+        "potential": 5,
+        "durable": 4
+      }
+    },
+    {
+      "track": "B",
+      "format": "article",
+      "title": "科技园推OPC计划培育百间一人公司",
+      "audience": "一人公司创业者、园区招商与政策研究者",
+      "note": "香港01报道科技园推OPC BUILD计划，目标培育百间一人公司，首年聚焦四大行业。",
+      "scores": {
+        "market": 4,
+        "fit": 4,
         "cost": 3,
         "potential": 4,
         "durable": 4
       }
     },
     {
-      "track": "A",
-      "format": "article",
-      "title": "AI漫剧编剧：从暴富神话回到职业常态",
-      "audience": "想转行做AI漫剧编剧的内容从业者和自由职业者",
-      "note": "依据Sohu与新浪财经两篇报道：编剧从暴富神话回归职业常态、红利退潮后往哪走，适合做职业路径和收入预期管理。",
-      "scores": {
-        "market": 4,
-        "fit": 5,
-        "cost": 5,
-        "potential": 4,
-        "durable": 5
-      }
-    },
-    {
-      "track": "A",
-      "format": "article",
-      "title": "持械入宋：AI影像重构了谁来生产",
-      "audience": "关注AI短剧精品化和IP长线运营的制片方、平台运营",
-      "note": "依据21财经与极客公园报道：用IP和场景接住百亿流量、AI重构生产也在重构谁来生产，可做案例复盘。",
-      "scores": {
-        "market": 4,
-        "fit": 4,
-        "cost": 4,
-        "potential": 5,
-        "durable": 4
-      }
-    },
-    {
       "track": "B",
       "format": "video",
-      "title": "一人公司AI化：Codex工作流效率提升5倍",
-      "audience": "想用AI工具压缩人力成本的独立开发者和小微创业者",
-      "note": "依据CSDN报道：用Codex打造自动化工作流、效率提升5倍，适合做可复现的工作流演示。",
-      "scores": {
-        "market": 5,
-        "fit": 5,
-        "cost": 4,
-        "potential": 5,
-        "durable": 4
-      }
-    },
-    {
-      "track": "B",
-      "format": "article",
-      "title": "临港托举一人公司：工位、算力与订单怎么拿",
-      "audience": "准备注册一人公司、寻找政策与场地支持的青年创业者",
-      "note": "依据上观新闻报道：共享工位、算力补贴、订单对接、城市合伙人计划，可做政策申请路径梳理。",
-      "scores": {
-        "market": 4,
-        "fit": 5,
-        "cost": 5,
-        "potential": 4,
-        "durable": 5
-      }
-    },
-    {
-      "track": "B",
-      "format": "article",
-      "title": "山东16条举措：一人公司创业保障怎么用",
-      "audience": "山东及周边准备以一人公司形式创业的青年",
-      "note": "依据Sohu报道：山东16条举措织密OPC创业公司成长保障网，适合做政策条款拆解和适用条件说明。",
+      "title": "一个人怎么接入一条产业链",
+      "audience": "独立开发者、一人公司创业者、产业园区运营",
+      "note": "中国科技网报道兰州新区以“OPC+AI”探索产业发展新路径，提出“一个人，如何接入一条产业链”。",
       "scores": {
         "market": 4,
         "fit": 4,
-        "cost": 5,
+        "cost": 4,
         "potential": 4,
-        "durable": 5
+        "durable": 4
       }
     }
   ]
