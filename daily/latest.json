@@ -1,129 +1,129 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T09:34:00+08:00",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T09:27:00+08:00",
   "mode": "cloud",
-  "engine": "llm",
+  "engine": "rss",
   "hot": [
     {
       "track": "A",
-      "source": "手机新浪网",
-      "title": "两季不到5万换数十万回报，AI短剧成本账",
-      "heat": 5,
-      "note": "真实投入产出数字可直接做成算账式内容，对想入局的人有强决策价值。"
+      "source": "CSDN",
+      "title": "2026年学AI漫剧还能接单赚钱吗？关键是跑通生产流程",
+      "heat": 4,
+      "note": "这件事的关键在哪"
     },
     {
       "track": "B",
-      "source": "观点网",
-      "title": "一人公司年收入上限500万到2000万，怎么算的",
-      "heat": 5,
-      "note": "OPC收入天花板是创业赛道最容易被转发的硬结论，适合拆解成可验证的收入模型。"
+      "source": "央广网",
+      "title": "201个项目角逐！AI+OPC产业创新大赛总决赛在成都东部新区举行",
+      "heat": 4,
+      "note": "这件事的关键在哪"
     },
     {
       "track": "A",
-      "source": "光明网",
-      "title": "0.1%爆款率下，AI漫剧培训班在教什么",
+      "source": "川观新闻",
+      "title": "“AI漫剧出海”研讨会举办 荣罕：精品化内容创作才是未来",
       "heat": 4,
-      "note": "培训热与极低爆款率形成反差，能同时吸引想入局者和警惕割韭菜的观众。"
+      "note": "这件事的关键在哪"
     }
   ],
   "topics": [
     {
       "track": "A",
       "format": "video",
-      "title": "老爹沉迷AI短剧，女儿被怀疑图房车",
-      "audience": "关注家庭关系与AI内容影响的普通观众、短剧从业者",
-      "note": "依据万维读者网报道：中国老爹沉迷AI短剧并疑女儿图谋房车，家庭冲突具体可演。",
+      "title": "AI短剧的暴富神话，半年就退烧了",
+      "audience": "做 AI 漫剧的个人与中小团队",
       "scores": {
         "market": 4,
-        "fit": 5,
+        "fit": 4,
         "cost": 4,
-        "potential": 4,
+        "potential": 5,
         "durable": 3
-      }
+      },
+      "note": "这件事的关键在哪 · 来源：36Kr · 12-19，发布前请人工判断"
     },
     {
       "track": "A",
       "format": "video",
-      "title": "美术老师用AI还原靖康之变前夜",
-      "audience": "历史爱好者、AI短剧创作者、美术老师群体",
-      "note": "依据手机新浪网报道：28岁美术老师不追星不看短剧，用AI还原靖康之变前夜，人物反差强。",
-      "scores": {
-        "market": 4,
-        "fit": 5,
-        "cost": 4,
-        "potential": 5,
-        "durable": 4
-      }
-    },
-    {
-      "track": "A",
-      "format": "article",
-      "title": "游戏公司转做AI短剧，半月流水超百万美元",
-      "audience": "游戏行业从业者、短剧投资人与制作方",
-      "note": "依据ThePaper.cn报道：游戏公司转向AI短剧，半个月流水超100万美元，跨界案例有说服力。",
+      "title": "AI真人剧上线当天热度破7100万，南明这家AIGC企业凭什么？",
+      "audience": "做 AI 漫剧的个人与中小团队",
       "scores": {
         "market": 5,
-        "fit": 4,
+        "fit": 5,
         "cost": 4,
-        "potential": 5,
+        "potential": 4,
         "durable": 3
-      }
+      },
+      "note": "工具能替掉哪一步 · 来源：Sohu · 12-19，发布前请人工判断"
     },
     {
       "track": "A",
-      "format": "article",
-      "title": "微短剧侵权赔偿，千亿赛道该赔多少",
-      "audience": "短剧制作方、版权方、平台法务",
-      "note": "依据大众网深度调查：微短剧侵权赔偿之问，涉及千亿赛道，合规痛点明确。",
+      "format": "video",
+      "title": "“AI漫剧出海”主题研讨会举办 单宁：向外传播必须先做好本土化叙事",
+      "audience": "做 AI 漫剧的个人与中小团队",
       "scores": {
         "market": 4,
         "fit": 4,
-        "cost": 5,
-        "potential": 4,
-        "durable": 5
-      }
+        "cost": 4,
+        "potential": 3,
+        "durable": 3
+      },
+      "note": "这件事的关键在哪 · 来源：川观新闻 · 12-18，发布前请人工判断"
     },
     {
-      "track": "B",
-      "format": "article",
-      "title": "90后博士一人公司一年长成18人团队",
-      "audience": "想从一人公司起步的创业者、博士群体",
-      "note": "依据川观新闻报道：90后博士的一人公司一年成长为18人团队，路径可拆解。",
+      "track": "A",
+      "format": "video",
+      "title": "AI短剧，吃不了IP这碗“饭”",
+      "audience": "做 AI 漫剧的个人与中小团队",
       "scores": {
-        "market": 5,
+        "market": 3,
         "fit": 5,
-        "cost": 5,
-        "potential": 5,
-        "durable": 4
-      }
+        "cost": 3,
+        "potential": 3,
+        "durable": 3
+      },
+      "note": "这件事的关键在哪 · 来源：36氪 · 12-18，发布前请人工判断"
     },
     {
       "track": "B",
       "format": "article",
-      "title": "OPC+AI：一个人怎么接入一条产业链",
-      "audience": "一人公司创业者、地方产业园区运营者",
-      "note": "依据中国科技网报道：兰州新区以OPC+AI探索产业发展新路径，中国新闻网也报道一个人如何接入产业链。",
+      "title": "AI快跑 手搓不追 | 经观社论",
+      "audience": "想低成本起步的个体创业者",
       "scores": {
-        "market": 4,
-        "fit": 5,
-        "cost": 5,
-        "potential": 4,
-        "durable": 4
-      }
+        "market": 3,
+        "fit": 3,
+        "cost": 4,
+        "potential": 3,
+        "durable": 3
+      },
+      "note": "这件事的关键在哪 · 来源：经济观察网 · 12-18，发布前请人工判断"
     },
     {
       "track": "B",
       "format": "article",
-      "title": "科技园OPC BUILD计划：首年聚焦四大行业",
-      "audience": "香港及大湾区创业者、园区招商与政策研究者",
-      "note": "依据香港01报道：科技园推OPC BUILD计划，目标培育百间一人公司，首年聚焦四大行业。",
+      "title": "AI应用爆发驱动一人公司创业潮 多数OPC年收入上限500万至2000万元",
+      "audience": "想低成本起步的个体创业者",
       "scores": {
         "market": 4,
         "fit": 4,
-        "cost": 5,
-        "potential": 4,
-        "durable": 4
-      }
+        "cost": 3,
+        "potential": 3,
+        "durable": 3
+      },
+      "note": "成本到底差在哪 · 来源：观点网 · 12-18，发布前请人工判断"
+    },
+    {
+      "track": "B",
+      "format": "article",
+      "title": "90后博士的“一人公司” 一年成长为18人团队丨川报早读",
+      "audience": "想低成本起步的个体创业者",
+      "scores": {
+        "market": 4,
+        "fit": 3,
+        "cost": 3,
+        "potential": 3,
+        "durable": 3
+      },
+      "note": "这件事的关键在哪 · 来源：川观新闻 · 12-17，发布前请人工判断"
     }
   ]
 }

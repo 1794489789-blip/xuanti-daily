@@ -1,7 +1,10 @@
 {
-  "date": "2026-12-19",
-  "engine": "skip",
-  "pool": 0,
-  "errors": [],
-  "at": "2026-12-19T02:04:28.713Z"
+  "date": "2026-12-20",
+  "engine": "rss",
+  "pool": 30,
+  "errors": [
+    "pool=303",
+    "llm: AI 402 {\"error\":{\"message\":\"Insufficient Balance (request_id: 123199b9-044a-4410-b369-e302578efebd)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
+  ],
+  "at": "2026-12-20T01:28:02.444Z"
 }
