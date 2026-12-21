@@ -1,129 +1,129 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T09:27:00+08:00",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T09:58:00+08:00",
   "mode": "cloud",
-  "engine": "rss",
+  "engine": "llm",
   "hot": [
     {
       "track": "A",
-      "source": "CSDN",
-      "title": "2026年学AI漫剧还能接单赚钱吗？关键是跑通生产流程",
-      "heat": 4,
-      "note": "这件事的关键在哪"
+      "source": "同花顺财经",
+      "title": "AI短剧全量人审落地，承制方先承压",
+      "heat": 5,
+      "note": "监管口径从抽查转向全量人审，承制方成本与交付周期立刻变化，是当下最该拆解的行业变量。"
     },
     {
       "track": "B",
-      "source": "央广网",
-      "title": "201个项目角逐！AI+OPC产业创新大赛总决赛在成都东部新区举行",
+      "source": "观点网",
+      "title": "一人公司年收入上限500万到2000万，天花板在哪",
       "heat": 4,
-      "note": "这件事的关键在哪"
+      "note": "OPC收入上限被具体量化，适合做“一人公司到底能做多大”的算账型选题，直接回应创业者的规模焦虑。"
     },
     {
       "track": "A",
-      "source": "川观新闻",
-      "title": "“AI漫剧出海”研讨会举办 荣罕：精品化内容创作才是未来",
+      "source": "中国青年网",
+      "title": "AI漫剧培训火爆，0.1%爆款率里找答案",
       "heat": 4,
-      "note": "这件事的关键在哪"
+      "note": "培训热与极低爆款率形成反差，能拍出行业真实收益结构，比单纯讲工具更有信息增量。"
     }
   ],
   "topics": [
     {
       "track": "A",
       "format": "video",
-      "title": "AI短剧的暴富神话，半年就退烧了",
-      "audience": "做 AI 漫剧的个人与中小团队",
-      "scores": {
-        "market": 4,
-        "fit": 4,
-        "cost": 4,
-        "potential": 5,
-        "durable": 3
-      },
-      "note": "这件事的关键在哪 · 来源：36Kr · 12-19，发布前请人工判断"
-    },
-    {
-      "track": "A",
-      "format": "video",
-      "title": "AI真人剧上线当天热度破7100万，南明这家AIGC企业凭什么？",
-      "audience": "做 AI 漫剧的个人与中小团队",
+      "title": "全量人审之后，AI短剧承制方多花了哪些钱",
+      "audience": "AI短剧承制团队负责人、制片",
+      "note": "依据同花顺财经“AI短剧全量人审落地，国内承制方先承压”，拆解人审带来的流程与成本变化。",
       "scores": {
         "market": 5,
         "fit": 5,
         "cost": 4,
         "potential": 4,
-        "durable": 3
-      },
-      "note": "工具能替掉哪一步 · 来源：Sohu · 12-19，发布前请人工判断"
+        "durable": 4
+      }
     },
     {
       "track": "A",
-      "format": "video",
-      "title": "“AI漫剧出海”主题研讨会举办 单宁：向外传播必须先做好本土化叙事",
-      "audience": "做 AI 漫剧的个人与中小团队",
+      "format": "article",
+      "title": "零成本本地部署AI短剧全流程，实测哪步最卡",
+      "audience": "想低成本试水的个人创作者",
+      "note": "依据CSDN“零成本本地部署AI短剧全流程实测：从剧本到成片”，把实测过程整理成可复用的管线清单。",
       "scores": {
         "market": 4,
-        "fit": 4,
-        "cost": 4,
-        "potential": 3,
-        "durable": 3
-      },
-      "note": "这件事的关键在哪 · 来源：川观新闻 · 12-18，发布前请人工判断"
-    },
-    {
-      "track": "A",
-      "format": "video",
-      "title": "AI短剧，吃不了IP这碗“饭”",
-      "audience": "做 AI 漫剧的个人与中小团队",
-      "scores": {
-        "market": 3,
         "fit": 5,
-        "cost": 3,
-        "potential": 3,
-        "durable": 3
-      },
-      "note": "这件事的关键在哪 · 来源：36氪 · 12-18，发布前请人工判断"
+        "cost": 5,
+        "potential": 4,
+        "durable": 4
+      }
     },
     {
-      "track": "B",
-      "format": "article",
-      "title": "AI快跑 手搓不追 | 经观社论",
-      "audience": "想低成本起步的个体创业者",
+      "track": "A",
+      "format": "video",
+      "title": "美术老师手搓爆款AI短剧，他做对了哪几步",
+      "audience": "非技术背景的AI漫剧新人",
+      "note": "依据京报网“28岁腼腆美术老师‘手搓’爆款AI短剧”，用个体案例讲清从零到爆款的路径。",
       "scores": {
-        "market": 3,
-        "fit": 3,
+        "market": 4,
+        "fit": 5,
         "cost": 4,
-        "potential": 3,
+        "potential": 4,
         "durable": 3
-      },
-      "note": "这件事的关键在哪 · 来源：经济观察网 · 12-18，发布前请人工判断"
+      }
     },
     {
-      "track": "B",
+      "track": "A",
       "format": "article",
-      "title": "AI应用爆发驱动一人公司创业潮 多数OPC年收入上限500万至2000万元",
-      "audience": "想低成本起步的个体创业者",
+      "title": "AI漫剧出海，先做本土化叙事还是先铺量",
+      "audience": "AI漫剧出海团队、内容策划",
+      "note": "依据川观新闻“AI漫剧出海”研讨会中单宁“向外传播必须先做好本土化叙事”及王陌潇“针对不同海外市场制定不同策略”的观点。",
       "scores": {
         "market": 4,
         "fit": 4,
         "cost": 3,
-        "potential": 3,
+        "potential": 5,
+        "durable": 4
+      }
+    },
+    {
+      "track": "B",
+      "format": "video",
+      "title": "一人公司拼桌年会，500人50桌怎么拼起来的",
+      "audience": "一人公司创业者、自由职业者",
+      "note": "依据虎嗅网“一人公司兴起催生拼桌年会：北京计划500人50桌，酒店年会转向拼单化”，观察OPC社群化趋势。",
+      "scores": {
+        "market": 4,
+        "fit": 5,
+        "cost": 4,
+        "potential": 4,
         "durable": 3
-      },
-      "note": "成本到底差在哪 · 来源：观点网 · 12-18，发布前请人工判断"
+      }
     },
     {
       "track": "B",
       "format": "article",
-      "title": "90后博士的“一人公司” 一年成长为18人团队丨川报早读",
-      "audience": "想低成本起步的个体创业者",
+      "title": "兼职做AI萌宠影片月入10万，门槛到底在哪",
+      "audience": "想找副业的上班族、宝妈",
+      "note": "依据香港01“女子兼职制AI萌宠影片月入10万 每天仅花数小时 几乎没技术门槛”，拆解可复制与不可复制的部分。",
       "scores": {
-        "market": 4,
-        "fit": 3,
-        "cost": 3,
-        "potential": 3,
+        "market": 5,
+        "fit": 4,
+        "cost": 5,
+        "potential": 4,
         "durable": 3
-      },
-      "note": "这件事的关键在哪 · 来源：川观新闻 · 12-17，发布前请人工判断"
+      }
+    },
+    {
+      "track": "B",
+      "format": "article",
+      "title": "鄞州用场景和社区留人，一人公司需要什么配套",
+      "audience": "地方产业园区运营者、OPC创业者",
+      "note": "依据36Kr“鄞州以场景聚人以社区留人 探索AI时代‘一人公司’发展新路径”，讨论OPC落地的空间与政策配套。",
+      "scores": {
+        "market": 3,
+        "fit": 4,
+        "cost": 4,
+        "potential": 4,
+        "durable": 4
+      }
     }
   ]
 }
