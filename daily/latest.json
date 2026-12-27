@@ -1,128 +1,128 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T09:37:00+08:00",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T14:25:00+08:00",
   "mode": "cloud",
   "engine": "llm",
   "hot": [
     {
       "track": "A",
-      "source": "流媒体网",
-      "title": "喜马拉雅开放百部IP做AI漫剧，先抢哪类改编权",
+      "source": "联合早报",
+      "title": "前10月上线近55万部微短剧，AI剧超九成",
       "heat": 5,
-      "note": "平台方给出百部IP和上亿流量，是能直接拆成选题的确定性资源入口。"
+      "note": "这是本轮最硬的行业数据，能直接支撑“AI短剧已从尝鲜变成产能主体”的判断，适合做趋势解读和选题开篇。"
     },
     {
       "track": "B",
-      "source": "上观",
-      "title": "一人公司不是单打独斗：人+AI+社区怎么搭",
+      "source": "风闻",
+      "title": "1600万家一人公司，AI让一个人变成一支队伍",
       "heat": 5,
-      "note": "把OPC从口号落到可复制的协作结构，适合做方法论长文和访谈。"
+      "note": "“1600万家”是B赛道最有传播力的规模数字，能自然引出OPC定义、成本结构和写字楼空置等争议话题。"
     },
     {
       "track": "A",
-      "source": "36Kr",
-      "title": "夹缝里的AI中剧，主创算的是一笔什么账",
+      "source": "China Press",
+      "title": "去年零上榜，今年AI短剧包揽豆瓣榜单123",
       "heat": 4,
-      "note": "主创视角谈AI中剧是否好生意，能补上行业里最缺的成本与回收讨论。"
+      "note": "榜单结果比行业报告更有说服力，适合做“AI短剧质量是否真的追上来了”的对照式内容，容易引发讨论。"
     }
   ],
   "topics": [
     {
       "track": "A",
-      "format": "article",
-      "title": "AI漫剧抽卡烧钱：宿主系统到底缺哪一环",
-      "audience": "刚入局的AI漫剧制作团队和独立创作者",
-      "note": "依据CSDN博客对AI漫剧烧钱又烧心、无限抽卡系统的讨论，切中制作端最痛的返工成本。",
-      "scores": {
-        "market": 4,
-        "fit": 5,
-        "cost": 2,
-        "potential": 4,
-        "durable": 4
-      }
-    },
-    {
-      "track": "A",
       "format": "video",
-      "title": "一张AI脸演活疯批感，角色设定怎么拆",
-      "audience": "AI漫剧编剧、角色设计和配音运营",
-      "note": "依据新浪网对劣性心动AI生成脸疯批感的讨论，可拆成角色提示词与表演节奏的实操。",
-      "scores": {
-        "market": 4,
-        "fit": 5,
-        "cost": 2,
-        "potential": 4,
-        "durable": 3
-      }
-    },
-    {
-      "track": "A",
-      "format": "article",
-      "title": "酒企用数字人饮酒评酒，越界风险在哪",
-      "audience": "品牌方内容负责人和AI短剧合规审核",
-      "note": "依据新京报对AI短剧刮向酒企、数字人饮酒评酒是否越界的追问，适合做合规边界梳理。",
-      "scores": {
-        "market": 3,
-        "fit": 4,
-        "cost": 2,
-        "potential": 4,
-        "durable": 4
-      }
-    },
-    {
-      "track": "A",
-      "format": "video",
-      "title": "动画人谈AI：叙事能力才是护城河",
-      "audience": "传统动画从业者和AI短剧导演",
-      "note": "依据搜狐网对话熊智辉的观点，不要抵触AI工具，动画人的厉害之处是叙事能力。",
-      "scores": {
-        "market": 4,
-        "fit": 5,
-        "cost": 2,
-        "potential": 4,
-        "durable": 4
-      }
-    },
-    {
-      "track": "B",
-      "format": "article",
-      "title": "湖州青年用AI开一人公司，第一单从哪来",
-      "audience": "想用AI起步的个体创业者和地方园区运营",
-      "note": "依据中国新闻网对湖州青年加AI、一人公司如何闯出新天地的报道，适合做落地路径拆解。",
-      "scores": {
-        "market": 4,
-        "fit": 5,
-        "cost": 2,
-        "potential": 4,
-        "durable": 4
-      }
-    },
-    {
-      "track": "B",
-      "format": "video",
-      "title": "我的员工是AI：一人公司一天怎么排",
-      "audience": "准备离职做超级个体的职场人",
-      "note": "依据新华网创意微视频一人公司、我的员工是AI，可拍成一天工作流的纪实短片。",
+      "title": "成本不到实拍十分之一，AI短剧省在哪",
+      "audience": "想入局AI短剧的中小团队和个体创作者",
+      "note": "依据新浪财经“AI短剧成本不到传统实拍十分之一”和联合早报“前10月上线近55万部微短剧、AI剧超九成”，拆解成本结构与产能逻辑。",
       "scores": {
         "market": 5,
         "fit": 5,
+        "cost": 4,
+        "potential": 5,
+        "durable": 4
+      }
+    },
+    {
+      "track": "A",
+      "format": "video",
+      "title": "7位残障青年一个月做出AI漫剧",
+      "audience": "关注AI平权、残障就业和公益内容的观众",
+      "note": "依据搜狐网“杭州7位残障青年用1个月打造AI漫剧火了”，这是有具体人物、时间和成果的案例，适合拍成人物短片。",
+      "scores": {
+        "market": 4,
+        "fit": 5,
         "cost": 3,
+        "potential": 5,
+        "durable": 4
+      }
+    },
+    {
+      "track": "A",
+      "format": "article",
+      "title": "短剧是流量产品不是内容产品，这话怎么理解",
+      "audience": "短剧编剧、制片人和内容创业者",
+      "note": "依据每日经济新闻“星贤文化创始人陈坤：短剧本质上是流量产品，而非内容产品”，适合做观点拆解和创作方法论。",
+      "scores": {
+        "market": 4,
+        "fit": 4,
+        "cost": 5,
         "potential": 4,
-        "durable": 3
+        "durable": 5
+      }
+    },
+    {
+      "track": "A",
+      "format": "article",
+      "title": "AI漫剧烧钱又烧心，抽卡式生产卡在哪",
+      "audience": "正在用AI工具做漫剧的创作者和小工作室",
+      "note": "依据CSDN博客“AI漫剧‘烧钱’又‘烧心’：‘宿主’，你还没解锁‘无限抽卡’系统吗”，聚焦反复抽卡、返工和成本失控的真实痛点。",
+      "scores": {
+        "market": 4,
+        "fit": 5,
+        "cost": 5,
+        "potential": 4,
+        "durable": 4
       }
     },
     {
       "track": "B",
       "format": "article",
-      "title": "OPC创新社区启用，一人公司能拿到什么",
-      "audience": "一人公司创业者和地方招商、园区运营",
-      "note": "依据新华网浙江对温州漫谷海淘云OPC创新社区启用的报道，可梳理全链护航的具体服务项。",
+      "title": "OPC和个体户到底差在哪，十个问题说清",
+      "audience": "准备注册一人公司的自由职业者和早期创业者",
+      "note": "依据ThePaper.cn“什么是OPC？与传统个体户有何不同？十个问题读懂‘一人公司’”，做概念澄清和决策清单。",
       "scores": {
-        "market": 3,
-        "fit": 4,
-        "cost": 2,
+        "market": 5,
+        "fit": 5,
+        "cost": 5,
         "potential": 4,
+        "durable": 5
+      }
+    },
+    {
+      "track": "B",
+      "format": "video",
+      "title": "00后把一人公司开进安徽村庄",
+      "audience": "想返乡创业或寻找低成本办公地的年轻人",
+      "note": "依据中国新闻网“‘一人公司’进村 安徽‘00后’村庄长出创客新生态”，有具体地点和人群，适合拍成返乡创业纪实。",
+      "scores": {
+        "market": 4,
+        "fit": 5,
+        "cost": 4,
+        "potential": 5,
         "durable": 4
+      }
+    },
+    {
+      "track": "B",
+      "format": "article",
+      "title": "一人公司从哪三方面发力，中关村大会给了答案",
+      "audience": "关注AI创业政策与OPC生态的创业者和园区运营者",
+      "note": "依据搜狐网“一人公司从哪三方面发力？2026中关村人工智能OPC创业者大会答题”，结合新华网“美媒：‘一人公司’成中国年轻人创业新路径”做框架梳理。",
+      "scores": {
+        "market": 4,
+        "fit": 4,
+        "cost": 5,
+        "potential": 4,
+        "durable": 5
       }
     }
   ]
