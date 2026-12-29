@@ -1,10 +1,7 @@
 {
   "date": "2026-12-29",
-  "engine": "rss",
-  "pool": 30,
-  "errors": [
-    "pool=321",
-    "llm: The operation was aborted due to timeout"
-  ],
-  "at": "2026-12-29T07:39:10.348Z"
+  "engine": "skip",
+  "pool": 0,
+  "errors": [],
+  "at": "2026-12-29T07:44:59.707Z"
 }
