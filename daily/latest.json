@@ -1,129 +1,129 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T15:19:00+08:00",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T15:37:00+08:00",
   "mode": "cloud",
-  "engine": "llm",
+  "engine": "rss",
   "hot": [
     {
       "track": "A",
-      "source": "白鲸出海",
-      "title": "游戏营销公司转型AI剧：年入3000万，半年30人增至百人",
-      "heat": 5,
-      "note": "收入与团队扩张数据最硬，能撑起“AI剧到底怎么赚钱”的拆解选题。"
+      "source": "新浪网",
+      "title": "用AI的人，怎么就准时下班了？同样一天8小时，为什么有人准时下班，有人天天加班？ ​",
+      "heat": 4,
+      "note": "这件事的关键在哪"
     },
     {
       "track": "B",
-      "source": "风闻",
-      "title": "中国拥有1600万家“一人公司”，AI让一个人变成一支队伍",
-      "heat": 5,
-      "note": "1600万存量加AI杠杆，是B赛道最有大众共鸣的切口，适合做认知破题。"
+      "source": "新京报",
+      "title": "昌平揭牌AI“一人公司”社区，打造创新孵化新载体",
+      "heat": 4,
+      "note": "政策里能拿到什么"
     },
     {
       "track": "A",
-      "source": "白鲸出海",
-      "title": "批量生产AI短剧行不通了，抖音将限制同质化短剧上传数量",
+      "source": "新浪网",
+      "title": "新手奶爸喂AI 上百张便便照，只为换一份带娃的踏实底气|AI|90 后奶爸",
       "heat": 4,
-      "note": "平台规则转向直接决定团队生死，做“同质化红线与差异化打法”有强实操价值。"
+      "note": "这件事的关键在哪"
     }
   ],
   "topics": [
     {
       "track": "A",
       "format": "video",
-      "title": "年入3000万的AI剧公司，半年从30人扩到百人",
-      "audience": "想转型AI剧的中小游戏营销团队与短剧制作公司老板",
-      "note": "依据白鲸出海报道：游戏营销公司转型AI剧，年入3000万，半年30人增至百人；可拆其业务结构与扩张节奏。",
-      "scores": {
-        "market": 5,
-        "fit": 5,
-        "cost": 3,
-        "potential": 5,
-        "durable": 4
-      }
-    },
-    {
-      "track": "A",
-      "format": "article",
-      "title": "抖音限同质化短剧后，AI剧团队该改哪三件事",
-      "audience": "依赖批量上传的AI短剧制作团队与投流运营",
-      "note": "依据白鲸出海：抖音将限制同质化短剧上传数量；结合前10月55万部、AI剧占94%的供给过剩背景做应对清单。",
-      "scores": {
-        "market": 5,
-        "fit": 5,
-        "cost": 2,
-        "potential": 5,
-        "durable": 4
-      }
-    },
-    {
-      "track": "A",
-      "format": "article",
-      "title": "算力烧钱回款慢，AI短剧拿银行贷款要过哪几关",
-      "audience": "AI短剧公司创始人、财务负责人与产业园区招商人员",
-      "note": "依据证券时报：算力“烧钱”、回款滞后，AI短剧靠什么拿到银行贷款；可做融资条件与现金流管理拆解。",
+      "title": "横店演员出镜拍戏 屏幕上的脸却是AI合成的",
+      "audience": "做 AI 漫剧的个人与中小团队",
       "scores": {
         "market": 4,
         "fit": 4,
         "cost": 3,
-        "potential": 4,
-        "durable": 5
-      }
+        "potential": 5,
+        "durable": 3
+      },
+      "note": "这件事的关键在哪 · 来源：文学城 · 12-29，发布前请人工判断"
     },
     {
       "track": "A",
       "format": "video",
-      "title": "15天出一部AI剧，出海成本降在哪几个环节",
-      "audience": "做短剧出海的制片人与跨境内容运营",
-      "note": "依据CCTV节目官网：AI技术持续迭代、短剧出海成本大幅下降；结合马来西亚东方日报“15天出1部”的产能事实做流程拆解。",
-      "scores": {
-        "market": 5,
-        "fit": 4,
-        "cost": 3,
-        "potential": 5,
-        "durable": 4
-      }
-    },
-    {
-      "track": "B",
-      "format": "article",
-      "title": "县城一人公司怎么闭环：自媒体、地摊与本地活动",
-      "audience": "三四线城市想低成本起步的个体创业者",
-      "note": "依据虎嗅网：县城一人公司创业路径以自媒体流量、地摊合作与本地活动完成商业闭环；可做可复制步骤拆解。",
-      "scores": {
-        "market": 5,
-        "fit": 5,
-        "cost": 2,
-        "potential": 4,
-        "durable": 4
-      }
-    },
-    {
-      "track": "B",
-      "format": "video",
-      "title": "OPC和个体户差在哪，十个问题讲清一人公司",
-      "audience": "准备注册一人公司但分不清OPC与个体户的年轻人",
-      "note": "依据ThePaper.cn：什么是OPC、与传统个体户有何不同、十个问题读懂“一人公司”；适合做认知科普短视频。",
-      "scores": {
-        "market": 5,
-        "fit": 5,
-        "cost": 2,
-        "potential": 4,
-        "durable": 5
-      }
-    },
-    {
-      "track": "B",
-      "format": "article",
-      "title": "00后进村做一人公司，安徽村庄的创客生态怎么搭",
-      "audience": "关注乡村创业与地方产业政策的创业者、县域运营者",
-      "note": "依据中国新闻网：安徽“00后”村庄长出创客新生态；结合新浪财经河北建创业社区、搭服务平台托举“一人公司”做地方样本对比。",
+      "title": "千亿之后,短剧杀入“动荡”新年",
+      "audience": "做 AI 漫剧的个人与中小团队",
       "scores": {
         "market": 4,
+        "fit": 5,
+        "cost": 4,
+        "potential": 5,
+        "durable": 3
+      },
+      "note": "数字背后的机会 · 来源：流媒体网 · 12-29，发布前请人工判断"
+    },
+    {
+      "track": "A",
+      "format": "video",
+      "title": "阅文(00772.HK)升逾4% 今年短漫剧播放量逾2,000亿财经新闻Financial News",
+      "audience": "做 AI 漫剧的个人与中小团队",
+      "scores": {
+        "market": 5,
         "fit": 4,
         "cost": 3,
         "potential": 4,
-        "durable": 5
-      }
+        "durable": 3
+      },
+      "note": "数字背后的机会 · 来源：AASTOCKS.com · 12-29，发布前请人工判断"
+    },
+    {
+      "track": "A",
+      "format": "video",
+      "title": "金仲兵 | AI短剧行业分析：产能、回本率与内容取向",
+      "audience": "做 AI 漫剧的个人与中小团队",
+      "scores": {
+        "market": 3,
+        "fit": 5,
+        "cost": 3,
+        "potential": 4,
+        "durable": 3
+      },
+      "note": "这件事的关键在哪 · 来源：议报 · 12-29，发布前请人工判断"
+    },
+    {
+      "track": "B",
+      "format": "article",
+      "title": "“一人成军”的创业新实践",
+      "audience": "想低成本起步的个体创业者",
+      "scores": {
+        "market": 3,
+        "fit": 3,
+        "cost": 3,
+        "potential": 4,
+        "durable": 3
+      },
+      "note": "这件事的关键在哪 · 来源：新浪网 · 12-29，发布前请人工判断"
+    },
+    {
+      "track": "B",
+      "format": "article",
+      "title": "一人公司跑出超级个体，泽棣寻求天使轮融资",
+      "audience": "想低成本起步的个体创业者",
+      "scores": {
+        "market": 3,
+        "fit": 4,
+        "cost": 4,
+        "potential": 4,
+        "durable": 3
+      },
+      "note": "数字背后的机会 · 来源：36Kr · 12-29，发布前请人工判断"
+    },
+    {
+      "track": "B",
+      "format": "article",
+      "title": "上海“沪十条”力推OPC社区主理人，上师大把“一人公司”课堂搬进创业现场",
+      "audience": "想低成本起步的个体创业者",
+      "scores": {
+        "market": 3,
+        "fit": 3,
+        "cost": 3,
+        "potential": 4,
+        "durable": 3
+      },
+      "note": "政策里能拿到什么 · 来源：搜狐网 · 12-29，发布前请人工判断"
     }
   ]
 }
