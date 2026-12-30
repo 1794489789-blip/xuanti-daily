@@ -1,129 +1,129 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T15:37:00+08:00",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T15:09:00+08:00",
   "mode": "cloud",
-  "engine": "rss",
+  "engine": "llm",
   "hot": [
-    {
-      "track": "A",
-      "source": "新浪网",
-      "title": "用AI的人，怎么就准时下班了？同样一天8小时，为什么有人准时下班，有人天天加班？ ​",
-      "heat": 4,
-      "note": "这件事的关键在哪"
-    },
     {
       "track": "B",
       "source": "新京报",
-      "title": "昌平揭牌AI“一人公司”社区，打造创新孵化新载体",
+      "title": "昌平揭牌AI一人公司社区，首批入驻者图什么",
       "heat": 4,
-      "note": "政策里能拿到什么"
+      "note": "北京昌平刚落地AI一人公司社区，政策载体明确，能直接对接创业者真实诉求，适合做实地探访和入驻门槛拆解。"
     },
     {
       "track": "A",
-      "source": "新浪网",
-      "title": "新手奶爸喂AI 上百张便便照，只为换一份带娃的踏实底气|AI|90 后奶爸",
+      "source": "ThePaper.cn",
+      "title": "阅文短漫剧播放破2000亿，200部破亿意味着什么",
+      "heat": 5,
+      "note": "阅文2026年成绩单给出播放总量破2000亿、200部破亿的硬数据，是AI漫剧赛道少有的可量化行业坐标，值得做趋势复盘。"
+    },
+    {
+      "track": "A",
+      "source": "21财经",
+      "title": "Luckyshort蒋达峰：AI短剧爆款不靠堆人",
       "heat": 4,
-      "note": "这件事的关键在哪"
+      "note": "一线从业者直接否定堆人模式、强调科技爆炸，观点有冲突感，适合做方法对比和团队配置讨论。"
     }
   ],
   "topics": [
     {
       "track": "A",
       "format": "video",
-      "title": "横店演员出镜拍戏 屏幕上的脸却是AI合成的",
-      "audience": "做 AI 漫剧的个人与中小团队",
-      "scores": {
-        "market": 4,
-        "fit": 4,
-        "cost": 3,
-        "potential": 5,
-        "durable": 3
-      },
-      "note": "这件事的关键在哪 · 来源：文学城 · 12-29，发布前请人工判断"
-    },
-    {
-      "track": "A",
-      "format": "video",
-      "title": "千亿之后,短剧杀入“动荡”新年",
-      "audience": "做 AI 漫剧的个人与中小团队",
-      "scores": {
-        "market": 4,
-        "fit": 5,
-        "cost": 4,
-        "potential": 5,
-        "durable": 3
-      },
-      "note": "数字背后的机会 · 来源：流媒体网 · 12-29，发布前请人工判断"
-    },
-    {
-      "track": "A",
-      "format": "video",
-      "title": "阅文(00772.HK)升逾4% 今年短漫剧播放量逾2,000亿财经新闻Financial News",
-      "audience": "做 AI 漫剧的个人与中小团队",
+      "title": "AI短剧的钱被谁赚走了：拆解一条爆款的分账链",
+      "audience": "想做AI短剧变现的个体创作者和小团队",
+      "note": "依据东方财富《别被“一夜暴富”骗了：AI短剧的钱到底被谁赚走了？》，用分账链条拆解回应“暴富”预期。",
       "scores": {
         "market": 5,
-        "fit": 4,
-        "cost": 3,
-        "potential": 4,
-        "durable": 3
-      },
-      "note": "数字背后的机会 · 来源：AASTOCKS.com · 12-29，发布前请人工判断"
+        "fit": 5,
+        "cost": 4,
+        "potential": 5,
+        "durable": 4
+      }
     },
     {
       "track": "A",
       "format": "video",
-      "title": "金仲兵 | AI短剧行业分析：产能、回本率与内容取向",
-      "audience": "做 AI 漫剧的个人与中小团队",
+      "title": "横店演员出镜、屏幕换AI脸：短剧拍摄现场的新分工",
+      "audience": "短剧制片、演员经纪和AI后期从业者",
+      "note": "依据文学城《横店演员出镜拍戏 屏幕上的脸却是AI合成的》，呈现真人出镜与AI换脸并行的现场流程。",
       "scores": {
-        "market": 3,
+        "market": 4,
         "fit": 5,
         "cost": 3,
         "potential": 4,
-        "durable": 3
-      },
-      "note": "这件事的关键在哪 · 来源：议报 · 12-29，发布前请人工判断"
+        "durable": 4
+      }
     },
     {
-      "track": "B",
+      "track": "A",
       "format": "article",
-      "title": "“一人成军”的创业新实践",
-      "audience": "想低成本起步的个体创业者",
+      "title": "央视网点出的AI核对成本：提效之后谁来担责",
+      "audience": "重度使用AI的内容编辑和短剧编剧",
+      "note": "依据央视网《AI 把打字省下来，没省下核对和担责的精力》，讨论AI提效后核对与责任归属的隐性成本。",
       "scores": {
-        "market": 3,
-        "fit": 3,
-        "cost": 3,
+        "market": 4,
+        "fit": 5,
+        "cost": 5,
         "potential": 4,
-        "durable": 3
-      },
-      "note": "这件事的关键在哪 · 来源：新浪网 · 12-29，发布前请人工判断"
+        "durable": 5
+      }
     },
     {
-      "track": "B",
-      "format": "article",
-      "title": "一人公司跑出超级个体，泽棣寻求天使轮融资",
-      "audience": "想低成本起步的个体创业者",
+      "track": "A",
+      "format": "video",
+      "title": "腾讯视频把AI综艺排到2027：短剧之外的新内容赛道",
+      "audience": "关注AI内容布局的平台运营和制作公司",
+      "note": "依据36kr《腾讯视频2027年3档AI综艺布局 AI内容赛道从短剧延伸至长综艺》，梳理AI内容从短剧向长综艺延伸的路径。",
       "scores": {
-        "market": 3,
+        "market": 4,
         "fit": 4,
-        "cost": 4,
-        "potential": 4,
-        "durable": 3
-      },
-      "note": "数字背后的机会 · 来源：36Kr · 12-29，发布前请人工判断"
+        "cost": 3,
+        "potential": 5,
+        "durable": 4
+      }
     },
     {
       "track": "B",
       "format": "article",
-      "title": "上海“沪十条”力推OPC社区主理人，上师大把“一人公司”课堂搬进创业现场",
-      "audience": "想低成本起步的个体创业者",
+      "title": "海淀首批15位AI创作者签约入驻，一人公司平台怎么用",
+      "audience": "准备注册一人公司的AI创作者和独立开发者",
+      "note": "依据新浪新闻《海淀为“一人公司”搭平台，首批15位AI创作者签约入驻》，拆解平台入驻条件和签约创作者的实际收益。",
       "scores": {
-        "market": 3,
-        "fit": 3,
-        "cost": 3,
+        "market": 5,
+        "fit": 5,
+        "cost": 5,
         "potential": 4,
-        "durable": 3
-      },
-      "note": "政策里能拿到什么 · 来源：搜狐网 · 12-29，发布前请人工判断"
+        "durable": 4
+      }
+    },
+    {
+      "track": "B",
+      "format": "video",
+      "title": "三台电脑共用一套键鼠：一人公司的桌面切换实录",
+      "audience": "同时跑多个AI工具和账号的独立创业者",
+      "note": "依据新浪网《AI一人公司三台电脑共用一套键鼠切换》，展示一人公司多机协同的真实工作台配置。",
+      "scores": {
+        "market": 4,
+        "fit": 5,
+        "cost": 5,
+        "potential": 3,
+        "durable": 4
+      }
+    },
+    {
+      "track": "B",
+      "format": "article",
+      "title": "苏州司法局的一人公司合规手册，经营者先看哪几条",
+      "audience": "刚注册一人有限责任公司的个体创业者",
+      "note": "依据发现报告《苏州市司法局:《OPC企业合规风险防范手册第一期：一人有限责任公司经营者必备法律指南》》，提炼一人公司经营者必读的合规风险点。",
+      "scores": {
+        "market": 4,
+        "fit": 5,
+        "cost": 5,
+        "potential": 4,
+        "durable": 5
+      }
     }
   ]
 }
